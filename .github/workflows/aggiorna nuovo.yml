@@ -37,7 +37,7 @@ jobs:
 
       - name: Cerca gli annunci
         if: steps.ora.outputs.vai == 'si'
-        run: python cerca_orologi_ebay.py
+        run: python cerca_orologi_ebay+ricambi.py
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
