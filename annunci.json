@@ -24,14 +24,6 @@
   "ship": 10.0
  },
  {
-  "t": "festina",
-  "price": 5.45,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/168048710317",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "orologio Citizen automatico cal 6501 movimento corona originale logata bil.ok",
   "price": 5.45,
   "src": "eBay",
@@ -48,6 +40,14 @@
   "ship": 7.0
  },
  {
+  "t": "SANDA 2107 OROLOGIO VERDE RESITENTE ACQUA 50 M G STYLE STILE CASIO QUARZO WATCH",
+  "price": 6.51,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/801035114146",
+  "img": "",
+  "ship": 9.99
+ },
+ {
   "t": "VECCHIO OROLOGIO CASIO FUNZIONANTE MA IL QUADRANTE UN PO' GRAFFIATO COSÌ COME IN",
   "price": 6.52,
   "src": "eBay",
@@ -62,22 +62,6 @@
   "url": "https://www.ebay.it/itm/356608580054",
   "img": "",
   "ship": 2.2
- },
- {
-  "t": " TISSOT CAL. 781-1 : Ponte Ancora- Parti Ricambio come da Foto",
-  "price": 7.59,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/277736400968",
-  "img": "",
-  "ship": 3.0
- },
- {
-  "t": " TISSOT CAL. 781-1 : Copribascula- Parti Ricambio come da Foto",
-  "price": 7.59,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/277736377262",
-  "img": "",
-  "ship": 3.0
  },
  {
   "t": "Tissot  Cal. 782-1 : Bascula - Inserto come da Foto",
@@ -144,14 +128,6 @@
   "ship": 3.0
  },
  {
-  "t": " TISSOT CAL. 781-1 : Ruota Centro - Parti Ricambio come da Foto",
-  "price": 9.73,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/276364893639",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Tissot  Cal. 782-1 : Inserto come da Foto",
   "price": 9.73,
   "src": "eBay",
@@ -192,28 +168,12 @@
   "ship": 8.0
  },
  {
-  "t": "Watch Lot Fossil Airmaster AC-1637 & SHYE Quartz Spares Repair Parts",
-  "price": 10.69,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407422525958",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Casio MQ-24 1330 Orologio Quarzo Analogico Nero Resina Water Resist",
   "price": 10.69,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/307334656238",
   "img": "",
   "ship": 2.0
- },
- {
-  "t": "Orologio Swatch - non funzionante (per pezzi di ricambio)",
-  "price": 10.69,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/138010243856",
-  "img": "",
-  "ship": 4.5
  },
  {
   "t": "TISSOT Libretto Booklet \"Official Timekeeper\" Sports 2006 in the World",
@@ -256,22 +216,6 @@
   "ship": 9.0
  },
  {
-  "t": "vecchia rara parte ricambio orologio corona 4,7 mm tige X Tissot 27 B-1 vintage",
-  "price": 10.79,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/127714277034",
-  "img": "",
-  "ship": 6.5
- },
- {
-  "t": "SECTOR ADVENTURE RICAMBI",
-  "price": 10.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227575507553",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Citizen Orologio Uomo Cronografo Analogico Quadrante Nero Bracciale Argento/Oro",
   "price": 10.8,
   "src": "eBay",
@@ -286,14 +230,6 @@
   "url": "https://www.ebay.it/itm/117033777789",
   "img": "",
   "ship": 5.0
- },
- {
-  "t": "Orologio Sector donna  non funzionante (per ricambi)",
-  "price": 10.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307334508021",
-  "img": "",
-  "ship": 5.5
  },
  {
   "t": "fondello Benetton by Bulova Ø 27,8 x 25,5 mm case back cover stainless steel old",
@@ -318,22 +254,6 @@
   "url": "https://www.ebay.it/itm/267865136937",
   "img": "",
   "ship": 7.76
- },
- {
-  "t": "Fossil Orologio da polso quarzo analogico pelle marrone cassa nera rotondo",
-  "price": 10.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267869648110",
-  "img": "",
-  "ship": 7.76
- },
- {
-  "t": "Citizen Ref. 5510 Quartz analogico giorno/data acciaio argento PEZZI DI RICAMBIO",
-  "price": 10.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198810389892",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "TISSOT Fondello Cassa ",
@@ -392,14 +312,6 @@
   "ship": 15.0
  },
  {
-  "t": "Casio MQ-24 orologio quarzo analogico cassa nera quadrante bianco solo cassa",
-  "price": 12.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336927465813",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Cronografo Sector No Limits",
   "price": 12.83,
   "src": "eBay",
@@ -422,22 +334,6 @@
   "url": "https://www.ebay.it/itm/316948659162",
   "img": "",
   "ship": 3.0
- },
- {
-  "t": " TISSOT CAL. 781-1 : Platina - Parti Ricambio come da Foto",
-  "price": 12.94,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/276364894304",
-  "img": "",
-  "ship": 3.0
- },
- {
-  "t": "Lotto 5 orologi (incluso Casio vintage) – 2 funzionanti + 3 da revisionare",
-  "price": 12.94,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407427274695",
-  "img": "",
-  "ship": 4.0
  },
  {
   "t": "1 Vite per fondello Case back screw Citizen Aqualand 1985 1996 C020 C022 C028",
@@ -472,14 +368,6 @@
   "ship": 10.0
  },
  {
-  "t": "Scatola Box Originale Pelle Orologio Maserati  Ottime Condizioni",
-  "price": 13.46,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/940159305197",
-  "img": "",
-  "ship": 6.99
- },
- {
   "t": "Cinturino in acciaio inossidabile con fibbia a farfalla per cinturino Tissot 20m",
   "price": 13.68,
   "src": "eBay",
@@ -512,26 +400,10 @@
   "ship": 0.0
  },
  {
-  "t": " TISSOT CAL. 781-1 : Bariletto- Parti Ricambio come da Foto",
-  "price": 14.01,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/277736387253",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Tissot 781/781-1 : Ponte Ruotismo- Inserto Come Da Foto",
   "price": 14.01,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/356006035052",
-  "img": "",
-  "ship": 3.0
- },
- {
-  "t": " TISSOT CAL. 781-1 : Ponte Ruotismo - Parti Ricambio come da Foto",
-  "price": 14.01,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/276364894851",
   "img": "",
   "ship": 3.0
  },
@@ -616,14 +488,6 @@
   "ship": 3.0
  },
  {
-  "t": "Citizen Quartz Orologio da polso solo cassa quarzo placcato oro per ricambi",
-  "price": 15.91,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820387423184",
-  "img": "",
-  "ship": 4.5
- },
- {
   "t": "Casio MTP-1183G Orologio Quarzo Analogico Quadrante Nero Bracciale Oro (scarico)",
   "price": 15.93,
   "src": "eBay",
@@ -646,14 +510,6 @@
   "url": "https://www.ebay.it/itm/277110062031",
   "img": "",
   "ship": 8.9
- },
- {
-  "t": "vecchia parte di ricambio orologio da polso tige Bulova accutron 2423.10 vintage",
-  "price": 16.14,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/127714416345",
-  "img": "",
-  "ship": 5.5
  },
  {
   "t": "TISSOT- GARANZIA  INTERNAZIONALE  CON  LIBRETTO  E  SACCHETTO - USATA",
@@ -720,14 +576,6 @@
   "ship": 2.99
  },
  {
-  "t": "Parti Di Ricambio Per Movimento Tissot 709 Donna",
-  "price": 16.15,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/157205530345",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Orologio Swatch Swiss Vintage 2001 Cassa Trasparente Cinturino Fiori",
   "price": 16.15,
   "src": "eBay",
@@ -744,36 +592,12 @@
   "ship": 5.0
  },
  {
-  "t": "Citizen Donna Non Funzionante",
-  "price": 16.15,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920197537826",
-  "img": "",
-  "ship": 5.0
- },
- {
   "t": "Citizen Promaster cronografo quarzo acciaio quadrante blu WR 100 m 40 mm",
   "price": 16.15,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/128213925656",
   "img": "",
   "ship": 5.0
- },
- {
-  "t": "Fossil BC-8523 orologio quarzo analogico acciaio pelle marrone vintage con box",
-  "price": 16.15,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198750221681",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Orologio Donna CASIO LTP-1280 Mod. 1330 Quarzo Bicolore Per Ricambi No Corona",
-  "price": 16.15,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/117564727595",
-  "img": "",
-  "ship": 6.0
  },
  {
   "t": "orologio vintage SEIKO Automatic donna - DA REVISIONARE",
@@ -830,14 +654,6 @@
   "url": "https://www.ebay.it/itm/158098328542",
   "img": "",
   "ship": 7.76
- },
- {
-  "t": "Casio Lotto 2 Orologi da Polso Quarzo Analogici Quadrante Bianco Nero",
-  "price": 16.15,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137967357066",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "Cint.Festina Ref:6582",
@@ -944,14 +760,6 @@
   "ship": 5.5
  },
  {
-  "t": "Orologio Fossil blu argento cinturino da riparare",
-  "price": 17.22,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960272351495",
-  "img": "",
-  "ship": 6.9
- },
- {
   "t": "Casio A168 Orologio digitale quarzo acciaio inox oro/argento 3 ATM allarme",
   "price": 17.22,
   "src": "eBay",
@@ -984,14 +792,6 @@
   "ship": 8.9
  },
  {
-  "t": "Cassa Orologio Fossil - Pezzi Di Ricambio",
-  "price": 18.82,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/158015135221",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Tissot, Original Card + Booklet - Garanzia, Vintage Never Used",
   "price": 19.25,
   "src": "eBay",
@@ -1000,28 +800,12 @@
   "ship": 8.9
  },
  {
-  "t": "3 custodie CASIO per OROLOGI originali LOTTO watch orologio z0",
-  "price": 19.36,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257879567212",
-  "img": "",
-  "ship": 5.89
- },
- {
   "t": "Orologio Fossil ES2442 bianco acciaio policarbonato quarzo",
   "price": 19.36,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/960272356587",
   "img": "",
   "ship": 6.9
- },
- {
-  "t": "movimento manuale orologio Bulova cal. 6CL 496 movement watch for parts vintage",
-  "price": 19.36,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/127572244425",
-  "img": "",
-  "ship": 7.0
  },
  {
   "t": "Orologio Tribe by Breil Brick EW0135 QUARTZ IN SCATOLA FOSSIL DA REVISIONARE",
@@ -1040,14 +824,6 @@
   "ship": 9.4
  },
  {
-  "t": "citizen laminato oro uso Ricambio",
-  "price": 19.36,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206763518737",
-  "img": "",
-  "ship": 9.5
- },
- {
   "t": "Citizen 2510-S018578 HSB orologio quarzo analogico data WR 50 quadrante bianco",
   "price": 19.72,
   "src": "eBay",
@@ -1062,14 +838,6 @@
   "url": "https://www.ebay.it/itm/235348012692",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Lotto Fossil Road Trip JR-7752 Vintage Orologio LED Scatola Ricambi Non Testato",
-  "price": 20.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336916454585",
-  "img": "",
-  "ship": 5.0
  },
  {
   "t": "Casio orologio digitale vintage anni 80 al quarzo metallo oro quadrante nero",
@@ -1102,14 +870,6 @@
   "url": "https://www.ebay.it/itm/285897836485",
   "img": "",
   "ship": 4.29
- },
- {
-  "t": "Fossil Arkitekt FS-3385 Uomo quarzo cassa rettangolare datario pelle nera 5ATM",
-  "price": 20.43,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960196818423",
-  "img": "",
-  "ship": 5.9
  },
  {
   "t": "Genuine Wittnauer 6FF watch movement = FHF 120 watch movement = Bulova 6AH.",
@@ -1152,14 +912,6 @@
   "ship": 8.0
  },
  {
-  "t": "ricambi o riparazione orologio donna vintage Bulova quartz 28 mm",
-  "price": 20.43,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366745091469",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Orologio Festina . seconda mano - senza cinturino",
   "price": 21.29,
   "src": "eBay",
@@ -1184,22 +936,6 @@
   "ship": 8.9
  },
  {
-  "t": "GERMANOW-SIMON CRYSTALS 4 TISSOT WATCH BRAND NEW NOS FOR PARTS LOT 2",
-  "price": 21.45,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/296523008867",
-  "img": "",
-  "ship": 5.8
- },
- {
-  "t": "TISSOT AUTOMATIC+SWISS PAUL BUHRE WATCH CRYSTALS BRAND NEW NOS FOR PARTS LOT",
-  "price": 21.45,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/297261008932",
-  "img": "",
-  "ship": 7.8
- },
- {
   "t": "MASERATI  1  MAGLIA PER BRACCIALE-LARGHEZZA  18 mm- NUOVO-MAI USATE ( 3 )",
   "price": 21.45,
   "src": "eBay",
@@ -1214,14 +950,6 @@
   "url": "https://www.ebay.it/itm/267148615490",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "vecchia rara parte ricambio corona a vite 5,1 mm con tige X Bulova accutron 247",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/127714163797",
-  "img": "",
-  "ship": 7.0
  },
  {
   "t": "MASERATI  1  MAGLIA PER BRACCIALE-LARGHEZZA  18 mm- NUOVO-MAI USATE ( 2 )",
@@ -1244,14 +972,6 @@
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/960315940562",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Casio MTP-1303L Orologio Uomo Quarzo Analogico Blu WR 50 m Pelle Blu",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407399722433",
   "img": "",
   "ship": 0.0
  },
@@ -1280,14 +1000,6 @@
   "ship": 0.0
  },
  {
-  "t": "CITIZEN CHRONOGRAPH RICAMBI",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227574205097",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Chronostar by Sector Chronostar Donna quarzo analogico acciaio argento 3 ATM",
   "price": 21.5,
   "src": "eBay",
@@ -1296,34 +1008,10 @@
   "ship": 4.0
  },
  {
-  "t": "Orologio citizen donna - NON funzionante",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336861149006",
-  "img": "",
-  "ship": 4.0
- },
- {
   "t": "Casio Vintage A158W orologio digitale al quarzo, bracciale acciaio, mimetico",
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/287781214506",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Orologio Donna SEIKO 1N00-0HA0 Vintage Dorato Quarzo Da Revisionare Ricambi",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880159229116",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Orologio Polso Uomo Festina 8840 - Non funzionante",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/940020247739",
   "img": "",
   "ship": 5.0
  },
@@ -1340,14 +1028,6 @@
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/168426333233",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "4X MANUALE PER USO ISTRUZIONI  OROLOGIO SECTOR GMT CHRONO ALARM ANALOGICDIGITALE",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880082091769",
   "img": "",
   "ship": 5.0
  },
@@ -1384,18 +1064,18 @@
   "ship": 5.5
  },
  {
-  "t": "Per Fossil Arkitekt FS4091 Ricambi Orologio Uomo Acciaio Vintage ",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/157906603408",
-  "img": "",
-  "ship": 5.5
- },
- {
   "t": "OROLOGIO DA POLSO FESTINA UOMO - USATO",
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267660870509",
+  "img": "",
+  "ship": 6.0
+ },
+ {
+  "t": "OROLOGIO FESTINA DONNA ROSA CON COFANETTO",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/157519035608",
   "img": "",
   "ship": 6.0
  },
@@ -1414,14 +1094,6 @@
   "url": "https://www.ebay.it/itm/147723171768",
   "img": "",
   "ship": 7.0
- },
- {
-  "t": "Seiko Quartz 9023-7000 orologio uomo analogico giorno/data acciaio pelle nera",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198857014331",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "Quadrante Festina 6596",
@@ -1508,22 +1180,6 @@
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/147631060046",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "`Bulova donna Quartz Swiss 16,1mm dorato - guasto per ricambi`",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407198923660",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "Bulova Donna Quartz Swiss Made 17,5mm Rettangolare - Guasto per Ricambi",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407198919040",
   "img": "",
   "ship": 9.4
  },
@@ -1624,26 +1280,10 @@
   "ship": 12.0
  },
  {
-  "t": "lotto Casio, orologi da sistemare o per ricambi ",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801035267335",
-  "img": "",
-  "ship": 15.0
- },
- {
   "t": "Seiko Quartz Chronograph Alarm 7T32-F010 uomo vintage ",
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/366881684260",
-  "img": "",
-  "ship": 15.0
- },
- {
-  "t": "Orologio TISSOT modello L830 rm donna al quarzo Per Restauro   O Ricambi ",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307072186255",
   "img": "",
   "ship": 15.0
  },
@@ -1672,22 +1312,6 @@
   "ship": null
  },
  {
-  "t": "LORUS (Seiko) Chrono N945 7A90 - case, dial, hands, crown (for parts or project)",
-  "price": 22.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147651322677",
-  "img": "",
-  "ship": 5.5
- },
- {
-  "t": "SECTOR Expander EXP 202 Uomo Quarzo 50m Giorno Data Nero/Arancio Non Funzionante",
-  "price": 22.25,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257823764552",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "United Colors of Benetton by Bulova SC28929 quarzo analogico mappa con scatola",
   "price": 22.27,
   "src": "eBay",
@@ -1700,22 +1324,6 @@
   "price": 22.54,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/318536583706",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Seiko 5 vintage automatic 2906-130L R - not working",
-  "price": 23.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147710506356",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Swatch Gent Big Seven GB730 1994/95 Solo Cassa Funzionante Batteria Nuova",
-  "price": 23.58,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880202752258",
   "img": "",
   "ship": 5.0
  },
@@ -1792,14 +1400,6 @@
   "ship": 0.0
  },
  {
-  "t": "Caravelle by Bulova  - NON FUNZIONANTE - per ricambi / riparazione",
-  "price": 24.46,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407185134747",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Casio Orologio da polso adulto unisex nuovo con scatola e documenti",
   "price": 24.47,
   "src": "eBay",
@@ -1860,14 +1460,6 @@
   "price": 24.62,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/800965620577",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Ricambio Per CITIZEN AQUALAND C023 Fondello",
-  "price": 24.62,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137998783691",
   "img": "",
   "ship": 10.0
  },
@@ -1944,14 +1536,6 @@
   "ship": 0.0
  },
  {
-  "t": "Fossil Riley Mini Orologio Donna Acciaio Color Oro Cristalli – Vetro Rotto –...",
-  "price": 26.6,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/306787587545",
-  "img": "",
-  "ship": 4.0
- },
- {
   "t": "Seiko Quartz 4104 analogico giorno/data, quadrante nero, bracciale acciaio",
   "price": 26.6,
   "src": "eBay",
@@ -1974,14 +1558,6 @@
   "url": "https://www.ebay.it/itm/293699942841",
   "img": "",
   "ship": 8.9
- },
- {
-  "t": "Seiko Vintage Lady Quartz - Not Working",
-  "price": 26.6,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800764919238",
-  "img": "",
-  "ship": 9.9
  },
  {
   "t": "MASERATI-SCATOLA PER OROLOGIO-VINTAGE-CON LIBRETTO-RARE WATCH BOX-CASE-CAJA-BOIT",
@@ -2064,14 +1640,6 @@
   "ship": 0.0
  },
  {
-  "t": "Orologio Vintage Sector No Limits ADV 2500 Ref. 1851410027 Non Funzionante",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257888761501",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector Orologio",
   "price": 26.7,
   "src": "eBay",
@@ -2092,14 +1660,6 @@
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/840221504359",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Fossil Donna Orologio Quarzo Analogico Rettangolare Oro Pelle Nero TM-6202",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960210619589",
   "img": "",
   "ship": 0.0
  },
@@ -2152,14 +1712,6 @@
   "ship": 5.0
  },
  {
-  "t": "Swatch ref 8549 Swiss Made orologio da polso quarzo analogico pelle blu",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860234612471",
-  "img": "",
-  "ship": 5.0
- },
- {
   "t": "Orologio Sector 170 donna quadrante azzurro con brillantini",
   "price": 26.7,
   "src": "eBay",
@@ -2190,14 +1742,6 @@
   "url": "https://www.ebay.it/itm/147730298994",
   "img": "",
   "ship": 5.2
- },
- {
-  "t": "Orologio Tissot donna non funzionante",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307331594513",
-  "img": "",
-  "ship": 5.5
  },
  {
   "t": "Fossil ES8753 donna doppio quadrante vintage – elegante acciaio",
@@ -2248,14 +1792,6 @@
   "ship": 6.0
  },
  {
-  "t": "Fossill Me3029 Skeleton Da Riparare",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307169078125",
-  "img": "",
-  "ship": 6.0
- },
- {
   "t": "CARAVELLE BY BULOVA Vintage Watch Box Scatola per orologio Uhren box ",
   "price": 26.7,
   "src": "eBay",
@@ -2284,14 +1820,6 @@
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/397370464903",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Cassa TISSOT OROLOGIO FIBERGLASS Ref. 44710 For Parts",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/375925931300",
   "img": "",
   "ship": 8.0
  },
@@ -2326,14 +1854,6 @@
   "url": "https://www.ebay.it/itm/327435192324",
   "img": "",
   "ship": 9.0
- },
- {
-  "t": "Festina F16290 Uomo Quarzo Cronografo 10 ATM Acciaio Pelle Nera Nero",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840215129021",
-  "img": "",
-  "ship": 9.36
  },
  {
   "t": "Festina F20422 Orologio Donna Maglia Milanese Rosa Bianco Batteria Da Cambiare",
@@ -2416,36 +1936,12 @@
   "ship": 10.0
  },
  {
-  "t": "Citizen Quartz orologio quarzo analogico bianco pelle bordeaux",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336907216411",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Citizen Cronografo giugno 1989 rotto nn funziona ",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257806582832",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Fossil  Blue 40 Mm Acciaio Ref. AM 3291",
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/800189016543",
   "img": "",
   "ship": 10.0
- },
- {
-  "t": "Fossil orologio donna quarzo analogico rettangolare pelle marrone",
-  "price": 27.2,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227540327239",
-  "img": "",
-  "ship": 9.4
  },
  {
   "t": "Fossil Orologio Uomo Cronografo Quarzo Tachimetro Datario Nero Nylon Beige",
@@ -2464,28 +1960,12 @@
   "ship": 9.4
  },
  {
-  "t": "Fossil Dual Time FS-4241 Orologio Uomo Quarzo Analogico Pelle Nero 10 ATM",
-  "price": 27.65,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840193869055",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Casio Vintage F-91W – Orologio Digitale Unisex",
   "price": 27.73,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/336928928999",
   "img": "",
   "ship": 1.0
- },
- {
-  "t": "Orologio Caravelle Bulova Quarzo Per Ricambi O Aggiustare",
-  "price": 27.74,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227271274720",
-  "img": "",
-  "ship": 3.8
  },
  {
   "t": "Sector 370 Cronografo Quarzo Analogico Acciaio Inox Bracciale Mesh Nero",
@@ -2600,14 +2080,6 @@
   "ship": 0.0
  },
  {
-  "t": "Bulova United Colors of Benetton Orologio quarzo analogico pelle verde",
-  "price": 29.82,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/398316310578",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Orologio Vintage Seiko Quartz 6432-5080 Placcato Oro – Non testato / DaRevisiona",
   "price": 29.82,
   "src": "eBay",
@@ -2688,14 +2160,6 @@
   "ship": 8.9
  },
  {
-  "t": "Festina crono 3S10 non funzionante ",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267825900061",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector orologio uomo cronografo quarzo analogico acciaio quadrante nero",
   "price": 30.86,
   "src": "eBay",
@@ -2732,14 +2196,6 @@
   "price": 30.86,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/940168468944",
-  "img": "",
-  "ship": 6.0
- },
- {
-  "t": "Orologio Fossil ES-8746 Dual Time Vintage Doppio Fuso NON FUNZIONANTE",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307221349339",
   "img": "",
   "ship": 6.0
  },
@@ -2792,30 +2248,6 @@
   "ship": 8.0
  },
  {
-  "t": "ricambi o riparazione orologio vintage chrono quartz Sector ADV2000 Miyota 3S10",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366830962644",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Seiko Quartz orologio da polso al quarzo analogico acciaio, (NON FUNZIONANE)",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840020531005",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "Sector No Limits Orologio Cronografo Analogico Pelle Nero Cassa Argento",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366708762151",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio Vintage Sportstime By Bulova",
   "price": 30.86,
   "src": "eBay",
@@ -2832,28 +2264,12 @@
   "ship": 10.0
  },
  {
-  "t": "Certificati Garanzia Vintage e Libretti, Stock: Laurens-Altanus-Maserati-Bugatti",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/165283337602",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Citizen Quartz Orologio Donna Quarzo Analogico Bicolore Day-Date WR 50 m",
   "price": 31.01,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/920224219355",
   "img": "",
   "ship": 10.0
- },
- {
-  "t": "Fossil orologio uomo cronografo analogico acciaio inox argento quadrante blu",
-  "price": 31.18,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366853883874",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "movimento manuale orologio bilanciere OK Bulova 6CD Felsa F 4520 quadrante 16 mm",
@@ -2876,14 +2292,6 @@
   "price": 31.8,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/168275535984",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Scatola Box Originale Orologio Maserati In Pelle",
-  "price": 31.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/396453373663",
   "img": "",
   "ship": 0.0
  },
@@ -2920,22 +2328,6 @@
   "ship": 6.0
  },
  {
-  "t": "Bulova uomo cronografo quarzo quadrante blu pelle marrone 40mm ref A8591891NY",
-  "price": 31.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/168926098716",
-  "img": "",
-  "ship": 6.9
- },
- {
-  "t": "ricambi o riparazione orologio Citizen 50-9132 donna vintage 26 mm quartz",
-  "price": 31.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366850375813",
-  "img": "",
-  "ship": 8.5
- },
- {
   "t": "Orologio Swatch Chichirichi GR 112 ANNO 1992 NUOVO COMPLETO FUNZIONANTE",
   "price": 31.8,
   "src": "eBay",
@@ -2958,14 +2350,6 @@
   "url": "https://www.ebay.it/itm/297870647894",
   "img": "",
   "ship": 10.9
- },
- {
-  "t": "Bulova Quartz vintage 1979 N9 acciaio quadrante blu non funzionante",
-  "price": 31.85,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820389581039",
-  "img": "",
-  "ship": 5.0
  },
  {
   "t": "Sector 250 Chronograph Vintage – Quadrante Blu Azzurro – Anni '90/2000",
@@ -3040,14 +2424,6 @@
   "ship": 0.0
  },
  {
-  "t": "Seiko Quartz tank nero e oro 1986 · non funzionante",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/287777539740",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "orologio festina donna",
   "price": 31.9,
   "src": "eBay",
@@ -3080,34 +2456,10 @@
   "ship": 0.0
  },
  {
-  "t": "Cinturino Citizen, vera pelle, nuovo.",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880122783306",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Citizen Seven Orologio Quarzo Analogico Rettangolare Oro Pelle Marrone",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960178134478",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "CITIZEN ECO-DRIVE",
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227574209055",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Fossil FTW2113 orologio quarzo analogico acciaio pelle blu 20 mm 5 ATM",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801046894005",
   "img": "",
   "ship": 0.0
  },
@@ -3312,52 +2664,12 @@
   "ship": 8.0
  },
  {
-  "t": "Fossil ES3625 Donna Orologio Quarzo Cronografo Data Pelle Marrone Bianco",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227600993322",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Seiko Quartz LCD 0644-8000 Orologio Acciaio Quadrante Blu  NON FUNZIONANTE",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227496722438",
-  "img": "",
-  "ship": 9.0
- },
- {
-  "t": "BRACCIALE TISSOT T605026496 NUOVO DIFETTOSO CHIUSURA VENDO USO MAGLIE N 6",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/374703969624",
-  "img": "",
-  "ship": 9.0
- },
- {
   "t": "Sector No Limits R3251 orologio uomo quarzo analogico datario 10 ATM",
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/940072777896",
   "img": "",
   "ship": 9.36
- },
- {
-  "t": "Festina Uomo Orologio analogico data quadrante bianco pelle nera acciaio",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366714821296",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "Fossil orologio uomo quarzo cronografo acciaio argento quadrante bianco pelle",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880000706454",
-  "img": "",
-  "ship": 9.4
  },
  {
   "t": "Orologio da polso Fossil ES-2995",
@@ -3392,34 +2704,10 @@
   "ship": 10.0
  },
  {
-  "t": "SEIKO SQ100 7N43-8000 QUARTZ ACCIAIO VINTAGE - NON FUNZIONANTE ",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198775619079",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Raro OROLOGIO VINTAGE SEIKO 0634-5009 Digital LC Chronograph 1976 -  Ricambi",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336941742077",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Seiko 2x Quartz Rotti Nn Funzionanti",
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257898218461",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "TISSOT  Dream Lady - T0332101101300 Job Part Ricambio, Bracelet Tissot",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/236995937560",
   "img": "",
   "ship": 10.0
  },
@@ -3464,26 +2752,10 @@
   "ship": 10.0
  },
  {
-  "t": "Citizen Quartz orologio donna quarzo placcato oro quadrante bianco pelle nera",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860113929800",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Orologio uomo Relic by Fossil Casual Movimento al quarzo",
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267845235974",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "fossil Orologiobuomo Per Ricambio Come In Foto",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206763533364",
   "img": "",
   "ship": 10.0
  },
@@ -3640,36 +2912,12 @@
   "ship": 5.9
  },
  {
-  "t": "Seiko Vintage End Links B143S NOS New Old Stock For 7005-8030 7005-8032 - 18mm",
-  "price": 35.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800808612378",
-  "img": "",
-  "ship": 8.9
- },
- {
-  "t": "TISSOT TWO TIMER OROLOGIO DIGITALE/ANALOGICO PER RICAMBI",
-  "price": 35.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307319443403",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "FESTINA  2  MAGLIE PER BRACCIALE ACCIAIO-LARGHEZZA  20 mm -NUOVE-MAI USATE",
   "price": 35.01,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/298131145066",
   "img": "",
   "ship": 8.9
- },
- {
-  "t": "Festina F16178 orologio uomo quarzo analogico acciaio rettangolare pelle marrone",
-  "price": 35.02,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960194936908",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Swatch Chrono SCK103 “Windmill”  Usato!",
@@ -3728,6 +2976,14 @@
   "ship": 0.0
  },
  {
+  "t": "Swatch Lady Compass LV100 vintage 1990 con scatola e libretto funzionante Uhr",
+  "price": 36.06,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128244386027",
+  "img": "",
+  "ship": 3.95
+ },
+ {
   "t": "Orologio Citizen Vintage Quarzo Nero Oro - Bracciale Acciaio - Anni '80 '90",
   "price": 36.06,
   "src": "eBay",
@@ -3784,14 +3040,6 @@
   "ship": 9.4
  },
  {
-  "t": "lotto set 3 orologi donna Fossil Breil mini",
-  "price": 36.87,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840093976329",
-  "img": "",
-  "ship": 5.22
- },
- {
   "t": "Orologio solo tempo Bimbo Calypso by Festina K5856/5 gomma  blu con luce",
   "price": 37.0,
   "src": "eBay",
@@ -3824,28 +3072,12 @@
   "ship": 0.0
  },
  {
-  "t": "Fossil orologio uomo cronografo quarzo acciaio inox pelle nera 10 ATM",
-  "price": 37.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920169044190",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "TISSOT  2  MAGLIE PER BRACCIALE-ACCIAIO  E DORATE-LARG.  16 mm. -NUOVO-MAI USATE",
   "price": 37.0,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/296784888448",
   "img": "",
   "ship": 8.9
- },
- {
-  "t": "orologio Cronosteel By Citizen nos Vintage quartz watch New Old Stock Anni 90",
-  "price": 37.09,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227615172064",
-  "img": "",
-  "ship": 6.2
  },
  {
   "t": "Orologio Casio G-Shock G-7700-1ER (Modulo 3095) Originale made in Japan",
@@ -3860,22 +3092,6 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/327493297574",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Seiko Orologio donna quarzo oro quadrante nero pelle ref.0060-6281",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840221480748",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Orologio Seiko 5 automatico  35mm non funzionante",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227622842317",
   "img": "",
   "ship": 0.0
  },
@@ -3908,14 +3124,6 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900087796791",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Fossil ES3988 orologio donna quarzo analogico pelle beige cassa oro rosa 3 ATM",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198717647989",
   "img": "",
   "ship": 0.0
  },
@@ -3982,6 +3190,14 @@
   "url": "https://www.ebay.it/itm/147730294594",
   "img": "",
   "ship": 5.2
+ },
+ {
+  "t": "Casio Data Bank Telememo 50 DB 500 digitale quarzo acciaio bracciale modulo 262",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920261657616",
+  "img": "",
+  "ship": 5.22
  },
  {
   "t": "Orologio Sector Black Eagle Con Quadrante Bianco",
@@ -4064,10 +3280,10 @@
   "ship": 8.0
  },
  {
-  "t": "Sector 900 Uomo Quarzo Analogico Blu Pelle Acciao cinturino idi ricambio ",
+  "t": "Sector Sport 185 Alutek Orologio al  Quarzo Analogico Blu Quadrante Bianco",
   "price": 37.1,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/137937093395",
+  "url": "https://www.ebay.it/itm/137725183857",
   "img": "",
   "ship": 8.0
  },
@@ -4112,14 +3328,6 @@
   "ship": 9.36
  },
  {
-  "t": "Seiko Quartz Orologio da polso quarzo analogico cassa oro pelle nervosa",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/117474370835",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio da polso maschile Festina della collezione Number 9",
   "price": 37.1,
   "src": "eBay",
@@ -4160,26 +3368,10 @@
   "ship": 10.0
  },
  {
-  "t": "Seiko Day-date Automatic 7009-3180 For Parts  Vintage Watch Japan",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820480806264",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Seiko Quartz Water Resist 100M, Orologio Uomo Da Polso Anni 90",
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/820149837930",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Orologio Vintage Festina NON FUNZIONANTE.",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267824288640",
   "img": "",
   "ship": 10.0
  },
@@ -4320,14 +3512,6 @@
   "ship": 5.0
  },
  {
-  "t": "Sector Expander Uomo cronografo quarzo data quadrante nero pelle nera",
-  "price": 38.51,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336938678199",
-  "img": "",
-  "ship": 14.99
- },
- {
   "t": "Casio PRO TREK PRT-40 1470 digitale quarzo bussola WR 100 m (10 ATM)",
   "price": 38.58,
   "src": "eBay",
@@ -4376,22 +3560,6 @@
   "ship": 0.0
  },
  {
-  "t": "United Colors of Benetton by Bulova Orologio Quarzo Pelle Marrone",
-  "price": 39.18,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147671685814",
-  "img": "",
-  "ship": 6.0
- },
- {
-  "t": "Sector No Limits Underlab Cronografo Quarzo 100m Acciaio Pelle Nero 1851920018",
-  "price": 39.18,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/117451083536",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio Casio Vintage A168WE Camouflage Ottime condizioni",
   "price": 39.18,
   "src": "eBay",
@@ -4408,20 +3576,20 @@
   "ship": 0.0
  },
  {
+  "t": "Orologio Sector uomo ADV 1000 Vintage Watch collection!",
+  "price": 39.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257738375491",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Casio G-SHOCK GA-2100-1A3ER Quarzo Ana-Digi WR 200m Nero/Verde Box",
   "price": 39.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267861353116",
   "img": "",
   "ship": 10.0
- },
- {
-  "t": "Casio MDA-S10 H condizioni ottime Nuovo con piccoli segni funzionante",
-  "price": 39.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/237237653111",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Bulova Traditional Yachting Line Uomo quarzo analogico data quadrante nero",
@@ -4446,14 +3614,6 @@
   "url": "https://www.ebay.it/itm/366875245579",
   "img": "",
   "ship": 5.0
- },
- {
-  "t": "Seiko Kinetic SQ100 - 5M42 OA80 - not working",
-  "price": 40.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800822800816",
-  "img": "",
-  "ship": 5.5
  },
  {
   "t": "2 Casio orologio digitale vintage anni 80 al quarzo metallo oro quadrante nero",
@@ -4568,14 +3728,6 @@
   "ship": 10.9
  },
  {
-  "t": "Movimento orologio SEIKO 0439A-5007 non funzionante. For spare parts.",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128155137355",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch skeleton SUOB101 vintage",
   "price": 41.26,
   "src": "eBay",
@@ -4608,14 +3760,6 @@
   "ship": 6.0
  },
  {
-  "t": "SEIKO V742-6A20 Orologio '80 Vintage Wristwatch FOR PARTS",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/237250456643",
-  "img": "",
-  "ship": 6.9
- },
- {
   "t": "SEIKO H357-5000 Orologio AnaDigitale '80 Vintage Ana-Digi Wristwatch ",
   "price": 41.26,
   "src": "eBay",
@@ -4640,34 +3784,10 @@
   "ship": 7.0
  },
  {
-  "t": "orologio Sector , Donna",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800935063660",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "ricambi o riparazione Seiko 6530 orologio donna tank vintage quartz 25 mm",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366745070760",
-  "img": "",
-  "ship": 8.5
- },
- {
   "t": "Orologio Casio Vintage Casio Vintage LA670WGA-2 / LA670WEGA-2EF / LA670WGA-2DF",
   "price": 41.26,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/307337925343",
-  "img": "",
-  "ship": 9.0
- },
- {
-  "t": "ricambi o riparazione Seiko 2517 039 orologio donna vintage automatico 28 mm",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366646134349",
   "img": "",
   "ship": 9.0
  },
@@ -4704,14 +3824,6 @@
   "ship": 10.0
  },
  {
-  "t": "Tissot Ana-digi Vintage Watch Swiss For Parts",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820396120248",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "OROLOGIO FOSSIL DONNA STELLA  ES 1967 BIANCO anno 2008  originale",
   "price": 41.26,
   "src": "eBay",
@@ -4728,36 +3840,12 @@
   "ship": 10.0
  },
  {
-  "t": "Seiko Automatic 7009-3140 For Parts Or Ripair",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407333130109",
-  "img": "",
-  "ship": 12.0
- },
- {
   "t": "Bulova super seville quartz vintage Lady",
   "price": 41.26,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267556964924",
   "img": "",
   "ship": 12.0
- },
- {
-  "t": "Caravelle by Bulova orologio quarzo Swiss Made, quadrante bianco, pelle azzurra",
-  "price": 41.64,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198669095212",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "Seiko V700-8A10 orologio quarzo analogico quadrante blu cassa oro pelle nera",
-  "price": 41.75,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128211163152",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "orologio donna quarzo bulova 1A44L",
@@ -4830,22 +3918,6 @@
   "url": "https://www.ebay.it/itm/407399372889",
   "img": "",
   "ship": 5.22
- },
- {
-  "t": "ricambi o riparazione orologio Seiko 5Y23 6A60 donna vintage 34 mm quartz",
-  "price": 42.2,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366850345032",
-  "img": "",
-  "ship": 8.5
- },
- {
-  "t": "ricambi o riparazione orologio Seiko 5Y39 6020 donna vintage 34 mm quartz",
-  "price": 42.2,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366850340649",
-  "img": "",
-  "ship": 8.5
  },
  {
   "t": "TISSOT-SCATOLA PER OROLOGIO-VINTAGE-ORIGINALE-RARE WATCH BOX-CASE-CAJA-USATA",
@@ -4968,14 +4040,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Musical And Glory Dolichos SLZ102(musica non funzionante)",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895186691",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch Scuba And Glory Thalassion SDZ102",
   "price": 42.3,
   "src": "eBay",
@@ -4988,14 +4052,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257895178259",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Digital Touch YORK",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307329803308",
   "img": "",
   "ship": 0.0
  },
@@ -5120,22 +4176,6 @@
   "ship": 0.0
  },
  {
-  "t": "Orologio Vintage Caravelle by Bulova Quarzo 1981 P1 Acciaio NON FUNZIONANTE",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147727421071",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Citizen Quartz quarzo quadrante blu cassa oro cinturino pelle blu",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257897976370",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Citizen Dress Watch Unisex Quartz",
   "price": 42.3,
   "src": "eBay",
@@ -5180,14 +4220,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/327489405478",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Sector underlab data e chronograph per ricambi",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206738979382",
   "img": "",
   "ship": 5.0
  },
@@ -5240,14 +4272,6 @@
   "ship": 6.0
  },
  {
-  "t": "Citizen Eco-Drive Uomo orologio quarzo analogico, nero, giorno/data, pelle",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227609824481",
-  "img": "",
-  "ship": 6.0
- },
- {
   "t": "Orologio Fossil Defender In Acciaio",
   "price": 42.3,
   "src": "eBay",
@@ -5268,22 +4292,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/960170276387",
-  "img": "",
-  "ship": 7.0
- },
- {
-  "t": "Orologio Vintage Tissot Seastar Quartz N 550 Swiss Made - Da Riparare / Ricambi",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860116470840",
-  "img": "",
-  "ship": 7.0
- },
- {
-  "t": "Sector ADV 2500 orologio quarzo cronografo analogico blu pelle marrone",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407428326683",
   "img": "",
   "ship": 7.0
  },
@@ -5332,14 +4340,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/147725322867",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Lotto Orologio Benetton by Bulova vintage",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257874044910",
   "img": "",
   "ship": 8.0
  },
@@ -5400,18 +4400,18 @@
   "ship": 9.4
  },
  {
-  "t": "orologio uomo tissot non funzionante",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257731818117",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio da polso Sector 250 con quadrante blu e cinturino grigio",
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/800805600139",
+  "img": "",
+  "ship": 9.4
+ },
+ {
+  "t": "Orologio uomo SECTOR No Limits quarzo acciaio nero data WR100m",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/178506883029",
   "img": "",
   "ship": 9.4
  },
@@ -5456,6 +4456,14 @@
   "ship": 9.4
  },
  {
+  "t": "2002 Citizen Eco-Drive JDM \"Genta Style\"  Ref. E100-K17837 - Occasione Vintage",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128128481835",
+  "img": "",
+  "ship": 9.4
+ },
+ {
   "t": "Bulova ACCUTRON black presentation box  Nero Lucido Vedi Foto ",
   "price": 42.3,
   "src": "eBay",
@@ -5470,14 +4478,6 @@
   "url": "https://www.ebay.it/itm/236898273750",
   "img": "",
   "ship": 9.9
- },
- {
-  "t": "Festina Donna F16224 orologio quarzo rettangolare acciaio inox pelle viola 50m",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/168864877278",
-  "img": "",
-  "ship": 9.99
  },
  {
   "t": "Casio MTP-1302P Orologio Quarzo Analogico WR 50 m Data Bicolore Acciaio/Oro",
@@ -5536,14 +4536,6 @@
   "ship": 10.0
  },
  {
-  "t": "Sector 100 Golden Eagle ref. 2615427 quarzo data 100m pelle quadrante nero",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860168195096",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "SECTOR No Limits 3253531 cronografo quarzo acciaio quadrante nero 10 ATM",
   "price": 42.3,
   "src": "eBay",
@@ -5584,14 +4576,6 @@
   "ship": 10.0
  },
  {
-  "t": "Bulova Quartz Swiss Made quarzo analogico placcato oro data pelle marrone",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920135203929",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Orologio Citizen Marinaut Sapphire Uomo Acciaio 40mm Vetro Zaffiro Funzionante",
   "price": 42.3,
   "src": "eBay",
@@ -5624,14 +4608,6 @@
   "ship": 10.3
  },
  {
-  "t": "Seiko orologio quarzo analogico ref 2K01-0061 oro pelle marrone box non testato",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227661396323",
-  "img": "",
-  "ship": 12.0
- },
- {
   "t": "Seiko Quartz Donna vintage quadrante nero cassa placcata oro ref. 7329-0070A",
   "price": 42.3,
   "src": "eBay",
@@ -5644,14 +4620,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/407375212404",
-  "img": "",
-  "ship": 12.0
- },
- {
-  "t": "Citizen Quartz orologio quarzo analogico rettangolare oro quadrante bianco pelle",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206727049767",
   "img": "",
   "ship": 12.0
  },
@@ -5672,14 +4640,6 @@
   "ship": 15.0
  },
  {
-  "t": "Sector 270 Orologio Uomo Quarzo Cronografo 10 ATM Pelle Nero Quadrante Rosso",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267850717605",
-  "img": "",
-  "ship": 15.0
- },
- {
   "t": "Bulova Le Marwuand Quartz",
   "price": 42.3,
   "src": "eBay",
@@ -5696,6 +4656,14 @@
   "ship": null
  },
  {
+  "t": "Orologio Sector",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407201798855",
+  "img": "",
+  "ship": null
+ },
+ {
   "t": "orologio bulova vintage donna",
   "price": 42.3,
   "src": "eBay",
@@ -5708,14 +4676,6 @@
   "price": 42.91,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/407245318536",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "lotto verde militare Casio ",
-  "price": 43.13,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920250734652",
   "img": "",
   "ship": 0.0
  },
@@ -5766,14 +4726,6 @@
   "url": "https://www.ebay.it/itm/366885201492",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Sector No Limits 185 Orologio Uomo Diver Black 45 mm - Full Set",
-  "price": 43.96,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880091999424",
-  "img": "",
-  "ship": 9.36
  },
  {
   "t": "Citizen Quartz orologio digitale quarzo nero/oro water resist data P230-A50554",
@@ -5992,14 +4944,6 @@
   "ship": 9.4
  },
  {
-  "t": "Festina F16585 Orologio Uomo Quarzo Data quadrante nero pelle nera 10 ATM",
-  "price": 45.42,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/117558139127",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Vagary by Citizen orologio uomo quarzo analogico datario 50m cassa nera blu",
   "price": 45.42,
   "src": "eBay",
@@ -6104,22 +5048,6 @@
   "ship": 7.0
  },
  {
-  "t": "Sector VIP Technical Orologio Quarzo Swiss Made 5 ATM Acciaio Pelle Marrone",
-  "price": 46.46,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860044556046",
-  "img": "",
-  "ship": 9.4
- },
- {
-  "t": "Fossil Orologio da polso uomo analogico quadrante nero datario pelle marrone",
-  "price": 46.95,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800994685929",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Seiko V732-0070 Quarzo analogico giorno/data, quadrante nero, 36mm acciaio",
   "price": 47.06,
   "src": "eBay",
@@ -6134,14 +5062,6 @@
   "url": "https://www.ebay.it/itm/366613782049",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Orologio Nintendo Donkey Kong 1993 GIG Seiko per Ricambi + Custodia Originale",
-  "price": 47.4,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860044187228",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Orologio Citizen Quartz Vintage Dorato – Quadrante Nero (Batteria Nuova)",
@@ -6196,14 +5116,6 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227647735480",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Seiko Quartz 7N89-1010 quarzo rettangolare data oro quadrante bianco pelle",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801019197294",
   "img": "",
   "ship": 0.0
  },
@@ -6512,12 +5424,12 @@
   "ship": 8.0
  },
  {
-  "t": "SECTOR No Limits 230321 quarzo analogico acciaio, quadrante nero data 10ATM",
+  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
   "price": 47.5,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/366872508030",
+  "url": "https://www.ebay.it/itm/820121453599",
   "img": "",
-  "ship": 8.0
+  "ship": 8.5
  },
  {
   "t": "Swatch Vintage Art. SKG101 \"Serpent Soup\" (2004) – Perfettamente funzionante.",
@@ -6532,14 +5444,6 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/377596842007",
-  "img": "",
-  "ship": 9.0
- },
- {
-  "t": "Orologio BULOVA Le Marquand Acciaio 857  49  01 - Nos  (  Non Funzionante  )",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/327299180628",
   "img": "",
   "ship": 9.0
  },
@@ -6592,14 +5496,6 @@
   "ship": 10.0
  },
  {
-  "t": "Lotto 6 Orologi Vintage Uomo/ donna - Dreffa Geneve + Sector + Timex + Bulova - ",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137963090983",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Orologio Digitale Sportivo Sector Expander – Nero/Arancione con Scatola",
   "price": 47.5,
   "src": "eBay",
@@ -6632,6 +5528,14 @@
   "ship": null
  },
  {
+  "t": "orologio Fossil",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/366140786071",
+  "img": "",
+  "ship": null
+ },
+ {
   "t": "Casio G-Shock G7900 3194 nero",
   "price": 47.54,
   "src": "eBay",
@@ -6654,14 +5558,6 @@
   "url": "https://www.ebay.it/itm/128222476509",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Lotto Orologio Benetton by Bulova vintage come nuovi. Aperti, ma mai usati",
-  "price": 48.02,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/365899330067",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Sector Orologio Uomo Quarzo Analogico Acciaio Inox Quadrante Blu Datario",
@@ -6694,14 +5590,6 @@
   "url": "https://www.ebay.it/itm/900110997815",
   "img": "",
   "ship": 4.99
- },
- {
-  "t": "Festina Orologio Uomo Cronografo Quarzo Rettangolare Pelle Marrone Scatola",
-  "price": 49.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/327483673162",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "SECTOR EXPANDER 90 OROLOGIO QUARTZ ANALOGICO ACCIAIO WR 10 ATM NATO NYLON",
@@ -6776,28 +5664,12 @@
   "ship": 0.0
  },
  {
-  "t": "OROLOGIO SECTOR 650 CHRONOGRAPH SWISS LEGGI ANNUNCIO NON FUNZIONANTE DEL TUTTO",
-  "price": 49.99,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206695103535",
-  "img": "",
-  "ship": 6.9
- },
- {
   "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
   "price": 49.99,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/206657647063",
   "img": "",
   "ship": 6.9
- },
- {
-  "t": "Seiko Quartz orologio quarzo analogico rettangolare oro datario pelle marrone",
-  "price": 50.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900135226505",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Orologio VAMP blu (no citizen bulova)",
@@ -6854,5 +5726,13 @@
   "url": "https://www.ebay.it/itm/307325499096",
   "img": "",
   "ship": 9.0
+ },
+ {
+  "t": "Orologi promozionali SECTOR ",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/800632594429",
+  "img": "",
+  "ship": 9.4
  }
 ]
