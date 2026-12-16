@@ -82,11 +82,15 @@ def main():
     seen, rows = set(), []
     for brand in BRANDS:
         for item in search(token, brand):
-            if item["itemId"] in seen:
+            if item.get("itemId") in seen or not item.get("itemWebUrl"):
                 continue
-            if brand.lower() not in item["title"].lower():
+            if brand.lower() not in item.get("title", "").lower():
                 continue
-            price = float(item["price"]["value"])
+            # alcuni annunci (aste, varianti) non hanno il campo "price": si saltano
+            info = item.get("price") or item.get("currentBidPrice")
+            if not info or info.get("currency", "EUR") != "EUR":
+                continue
+            price = float(info["value"])
             ship = shipping_cost(item)
             if price > MAX_PRICE or (ship is not None and ship > MAX_SHIP):
                 continue
