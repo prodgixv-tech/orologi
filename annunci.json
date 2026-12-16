@@ -1464,6 +1464,14 @@
   "ship": 5.2
  },
  {
+  "t": "Orologio Sector Expander 90 - Sportivo Nero e Giallo",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407336511150",
+  "img": "",
+  "ship": 5.49
+ },
+ {
   "t": "Orologio Sector Black Eagle Con Quadrante Bianco",
   "price": 37.1,
   "src": "eBay",
@@ -2160,14 +2168,6 @@
   "ship": 15.0
  },
  {
-  "t": "Orologio Sector",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407201798855",
-  "img": "",
-  "ship": null
- },
- {
   "t": "festina orologio uomo",
   "price": 43.41,
   "src": "eBay",
@@ -2724,14 +2724,6 @@
   "price": 49.58,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/128247555938",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "festina orologio uomo",
-  "price": 49.58,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/306589771202",
   "img": "",
   "ship": 5.0
  },
