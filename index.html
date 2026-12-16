@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Orologi sotto i 50 €</title>
+<meta name="claude:search" content="Vetrina di orologi a meno di 50 euro in riquadri colorati con titolo e prezzo. Cliccando su un riquadro si apre l’annuncio su Subito, Vinted o eBay. Si può filtrare per sito, per costo di spedizione e ordinare per prezzo. Simile a un catalogo di offerte o comparatore.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f5f0;--card:#fff;--tx:#1d1d1b;--mut:#6b6a66;--bd:#e4e1d8;--acc:#1d1d1b;--acctx:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#141413;--card:#1e1e1c;--tx:#f1efe8;--mut:#a3a199;--bd:#2f2f2c;--acc:#f1efe8;--acctx:#141413}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#141413;--card:#1e1e1c;--tx:#f1efe8;--mut:#a3a199;--bd:#2f2f2c;--acc:#f1efe8;--acctx:#141413}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.4}
+header{padding:32px 20px 8px;max-width:1100px;margin:0 auto}
+h1{margin:0 0 6px;font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
+header p{margin:0;color:var(--mut)}
+.bar{max-width:1100px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:999px;font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--acc);color:var(--acctx);border-color:var(--acc)}
+select{margin-left:auto;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:14px}
+.grid{max-width:1100px;margin:0 auto;padding:0 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:120px;padding:14px;border-radius:14px;color:#fff;text-decoration:none}
+.card:hover{filter:brightness(1.08)}
+.src{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.9}
+.ttl{font-size:14px;font-weight:600;line-height:1.25}
+.pr{font-size:22px;font-weight:800}
+.card.Vinted{background:#1e9e4a}
+.card.Subito{background:#e4002b}
+.card.eBay{background:#0b2a6b}
+.card.Subito{background:#e4002b}
+.pic{position:relative;display:block;aspect-ratio:1;background:#ecebe4}
+.pic img,.pic svg{width:100%;height:100%;object-fit:cover;display:block}
+.pic:hover{opacity:.92}
+.badge{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.price{position:absolute;bottom:10px;right:10px;background:#fff;color:#111;font-weight:700;padding:5px 11px;border-radius:999px;font-size:15px}
+.info{padding:12px 14px 14px}
+.info h3{margin:0 0 4px;font-size:15px}
+.info a{font-size:13px;color:inherit;font-weight:600;text-decoration:underline}
+.sh{font-size:12px;opacity:.9}.ship{max-width:1100px;margin:0 auto;padding:0 20px 8px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.ship input{flex:1;min-width:160px;max-width:320px}.note{max-width:1100px;margin:0 auto;padding:0 20px 12px;color:var(--mut);font-size:13px}
+.brandsec{max-width:1100px;margin:0 auto;padding:0 20px 24px}.brandsec h2{font-size:18px;margin:0 0 4px}.brandsec p{margin:0 0 12px;color:var(--mut);font-size:14px}.brands{display:flex;flex-wrap:wrap;gap:8px}.brands a{text-decoration:none;display:inline-block;background:#e4002b;color:#fff;border-color:#e4002b}.brands.vin a{background:#1e9e4a;border-color:#1e9e4a}.brands.ebay a{background:#0b2a6b;border-color:#0b2a6b}.brandsec h2.h2b{margin-top:18px}
+footer{max-width:1100px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Orologi sotto i 50 €</h1>
+<p>Tocca un riquadro per aprire l’annuncio sul sito originale.</p>
+</header>
+<div class="bar" id="bar"></div>
+<div class="ship"><label for="sl">Spedizione fino a <b id="sv">15 €</b></label><input id="sl" type="range" min="0" max="30" step="1" value="15"></div>
+<p class="note" id="note"></p>
+<main class="grid" id="grid"></main>
+<section class="brandsec"><h2>Cerca per marca su Subito</h2><p>Si apre la ricerca già pronta, sempre aggiornata.</p><div class="brands" id="brands"></div><h2 class="h2b">Cerca per marca su Vinted (max 50 €)</h2><div class="brands vin" id="brandsv"></div><h2 class="h2b">Cerca per marca su eBay (max 50 €, oggetti in Italia)</h2><div class="brands ebay" id="brandse"></div></section>
+<footer>I prezzi e la disponibilità possono cambiare: controlla sempre sul sito dell’annuncio.</footer>
+<script>
+// ===== MODIFICA QUI =====
+// Per ogni orologio: titolo, prezzo, sito (Subito, Vinted, eBay), link all’annuncio.
+// "img" è facoltativo: se vuoto viene disegnato un orologio di esempio.
+// Annunci inseriti a mano. Quelli di eBay arrivano in automatico da annunci.json
+const WATCHES=[
+ {t:"Festina F8888 uomo",price:39,src:"Subito",url:"https://www.subito.it/abbigliamento-accessori/orologio-da-uomo-festina-f8888-parma-671552190.htm",img:"",ship:2.39,st:"sped. da 2,39 € (punto di ritiro)"},
+ {t:"Sector 240 uomo",price:44,src:"Subito",url:"https://www.subito.it/abbigliamento-accessori/orologio-da-uomo-sector-240-3253945145-61764-parma-671385925.htm",img:"",ship:2.39,st:"sped. da 2,39 € (punto di ritiro)"},
+ {t:"Seiko De Luxe vintage automatico",price:36.72,src:"eBay",url:"https://www.ebay.it/itm/128248029812",img:"",ship:null},
+ {t:"Seiko 604506 vintage (da USA)",price:37.22,src:"eBay",url:"https://www.ebay.it/itm/177614390931",img:"",ship:null},
+ {t:"Seiko Electra 360 vintage (da USA)",price:46.54,src:"eBay",url:"https://www.ebay.it/itm/147729860107",img:"",ship:null},
+ {t:"Citizen cronografo uomo, quadrante nero",price:10.66,src:"eBay",url:"https://www.ebay.it/itm/860157846363",img:"",ship:1}
+];
+// ========================
+const COL={Subito:"#e4002b",Vinted:"#09808a",eBay:"#0064d2"};
+const FACES=["#1d3557","#2a6f4f","#8d2f3c","#444","#b08d57","#5b3f8c"];
+let filt="Tutti",ord="asc",maxShip=15;
+const bar=document.getElementById("bar"),grid=document.getElementById("grid");
+function drawing(i){const c=FACES[i%FACES.length];
+return '<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#ecebe4"/><rect x="42" y="4" width="16" height="22" rx="3" fill="#8a8880"/><rect x="42" y="74" width="16" height="22" rx="3" fill="#8a8880"/><circle cx="50" cy="50" r="27" fill="#d8d5ca"/><circle cx="50" cy="50" r="23" fill="'+c+'"/><path d="M50 50V34M50 50l11 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>';}
+function render(){
+ const srcs=["Tutti",...new Set(WATCHES.map(w=>w.src))];
+ bar.innerHTML="";
+ srcs.forEach(s=>{const b=document.createElement("button");b.className="chip";b.textContent=s;b.setAttribute("aria-pressed",s===filt);b.onclick=()=>{filt=s;render()};bar.appendChild(b)});
+ const sel=document.createElement("select");
+ sel.innerHTML='<option value="asc">Prezzo: dal più basso</option><option value="desc">Prezzo: dal più alto</option>';
+ sel.value=ord;sel.onchange=()=>{ord=sel.value;render()};bar.appendChild(sel);
+ const list=WATCHES.map((w,i)=>({...w,i})).filter(w=>filt==="Tutti"||w.src===filt).filter(w=>maxShip>=30||(w.ship!==null&&w.ship<=maxShip)).sort((a,b)=>ord==="asc"?a.price-b.price:b.price-a.price);
+ sv.textContent=maxShip>=30?"qualsiasi":maxShip+" €";
+ const hid=WATCHES.filter(w=>(filt==="Tutti"||w.src===filt)&&maxShip<30&&w.ship===null).length;
+ note.textContent=hid?hid+(hid===1?" annuncio nascosto perché la spedizione non è indicata.":" annunci nascosti perché la spedizione non è indicata."):"";
+ grid.innerHTML=list.map(w=>'<a class="card '+w.src+'" href="'+w.url+'" target="_blank" rel="noopener noreferrer"><span class="src">'+w.src+'</span><span class="ttl">'+w.t+'</span><span class="pr">'+String(w.price).replace(".",",")+' €</span><span class="sh">'+(w.st?w.st:w.ship===null?'spedizione da verificare':'+ '+String(w.ship).replace(".",",")+' € sped.')+'</span></a>').join("");
+}const sl=document.getElementById("sl"),sv=document.getElementById("sv"),note=document.getElementById("note");
+sl.oninput=()=>{maxShip=+sl.value;render()};
+const BR=["Casio","Seiko","Festina","Maserati","Tissot","Swatch","Sector","Bulova","Citizen","Fossil"];
+document.getElementById("brands").innerHTML=BR.map(b=>'<a class="chip" href="https://www.subito.it/annunci-italia/vendita/usato/?q='+encodeURIComponent(b+" orologio")+'" target="_blank" rel="noopener noreferrer">'+b+'</a>').join("");
+document.getElementById("brandsv").innerHTML=BR.map(b=>'<a class="chip" href="https://www.vinted.it/catalog?search_text='+encodeURIComponent(b+" orologio")+'&price_to=50" target="_blank" rel="noopener noreferrer">'+b+'</a>').join("");
+document.getElementById("brandse").innerHTML=BR.map(b=>'<a class="chip" href="https://www.ebay.it/sch/i.html?_nkw='+encodeURIComponent(b+" orologio")+'&_udhi=50&LH_PrefLoc=1" target="_blank" rel="noopener noreferrer">'+b+'</a>').join("");
+fetch("annunci.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{WATCHES.push(...d);render()}).catch(()=>{});
+render();
+</script>
+</body>
+</html>
