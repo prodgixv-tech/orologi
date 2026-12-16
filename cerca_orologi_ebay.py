@@ -99,7 +99,9 @@ def main():
             rows.append((price, ship, item["title"], item["itemWebUrl"],
                          seller.get("username", "?"),
                          seller.get("feedbackScore", "?")))
-    rows.sort()
+    # ordine per prezzo; a parità di prezzo, prima quelli con spedizione più bassa
+    # (se la spedizione manca, va in fondo): senza key, None e numeri non si confrontano
+    rows.sort(key=lambda r: (r[0], 9999 if r[1] is None else r[1]))
     out = []
     for price, ship, title, url, user, fb in rows:
         ship_txt = "da verificare" if ship is None else f"{ship:.2f} EUR"
