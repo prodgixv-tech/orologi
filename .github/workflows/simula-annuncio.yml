@@ -1,0 +1,49 @@
+name: Simula nuovo annuncio eBay
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Link dell'annuncio eBay"
+        required: true
+      titolo:
+        description: "Titolo dell'orologio"
+        required: true
+        default: "Orologio di prova"
+      prezzo:
+        description: "Prezzo in euro, con il punto (es. 25 oppure 25.5)"
+        required: true
+        default: "25"
+
+permissions:
+  contents: write
+
+jobs:
+  simula:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aggiungi l'annuncio alla pagina
+        env:
+          LINK: ${{ inputs.link }}
+          TITOLO: ${{ inputs.titolo }}
+          PREZZO: ${{ inputs.prezzo }}
+        run: |
+          jq --arg t "$TITOLO" --argjson p "$PREZZO" --arg u "$LINK" '. + [{t:$t,price:$p,src:"eBay",url:$u,img:"",ship:5}]' annunci.json > tmp.json
+          mv tmp.json annunci.json
+      - name: Manda la notifica al telefono
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          LINK: ${{ inputs.link }}
+          TITOLO: ${{ inputs.titolo }}
+          PREZZO: ${{ inputs.prezzo }}
+        run: |
+          printf '%s EUR - %s\n%s\n' "$PREZZO" "$TITOLO" "$LINK" > nuovi.txt
+          curl -s -H "Title: Nuovi orologi su eBay" -H "Click: https://prodgixv-tech.github.io/orologi/" --data-binary @nuovi.txt "https://ntfy.sh/$NTFY_TOPIC"
+      - name: Salva
+        run: |
+          git config user.name "simulazione"
+          git config user.email "bot@users.noreply.github.com"
+          git add annunci.json
+          git commit -m "Annuncio di prova"
+          git push
