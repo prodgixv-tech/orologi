@@ -103,6 +103,18 @@ def main():
               f"{user} ({fb}) | {url.split('?')[0]}")
         out.append({"t": title, "price": price, "src": "eBay",
                     "url": url.split("?")[0], "img": "", "ship": ship})
+    # annunci già presenti nell'esecuzione precedente: servono per capire quali sono nuovi
+    try:
+        with open("annunci.json", encoding="utf-8") as f:
+            vecchi = {x["url"] for x in json.load(f)}
+    except (OSError, ValueError, KeyError):
+        vecchi = set()
+    nuovi = [x for x in out if x["url"] not in vecchi]
+    with open("nuovi.txt", "w", encoding="utf-8") as f:
+        for x in nuovi[:10]:
+            f.write(f'{x["price"]:.2f} EUR - {x["t"][:70]}\n{x["url"]}\n')
+        if len(nuovi) > 10:
+            f.write(f"... e altri {len(nuovi) - 10} annunci\n")
     with open("annunci.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"\n{len(rows)} annunci salvati in annunci.json")
