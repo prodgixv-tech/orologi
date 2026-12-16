@@ -22,6 +22,13 @@ jobs:
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      - name: Avvisa sul telefono
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -s nuovi.txt ] && [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Title: Nuovi orologi su eBay" -H "Click: https://prodgixv-tech.github.io/orologi/" --data-binary @nuovi.txt "https://ntfy.sh/$NTFY_TOPIC"
+          fi
       - name: Salva il risultato
         run: |
           git config user.name "aggiornamento-automatico"
