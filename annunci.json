@@ -32,14 +32,6 @@
   "ship": 7.0
  },
  {
-  "t": "SANDA 2107 OROLOGIO VERDE RESITENTE ACQUA 50 M G STYLE STILE CASIO QUARZO WATCH",
-  "price": 6.51,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801035114146",
-  "img": "",
-  "ship": 9.99
- },
- {
   "t": "VECCHIO OROLOGIO CASIO FUNZIONANTE MA IL QUADRANTE UN PO' GRAFFIATO COSÌ COME IN",
   "price": 6.52,
   "src": "eBay",
@@ -544,6 +536,14 @@
   "ship": 8.0
  },
  {
+  "t": "Orologio Festina 6251",
+  "price": 23.58,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/127540028003",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Casio AQ41  modulo 746 quarzo analogico-digitale nero quadrante bianco",
   "price": 24.08,
   "src": "eBay",
@@ -766,14 +766,6 @@
   "url": "https://www.ebay.it/itm/286088980455",
   "img": "",
   "ship": 8.0
- },
- {
-  "t": "Tissot Chronograph F1 - non testato",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366793336058",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Swatch Orologio da polso bambina quarzo analogico animali dinosauri blu",
@@ -1420,6 +1412,14 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/960315950460",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Bulova Chronograph C860715 Orologio Quarzo Cronografo Data Blu Acciaio 3 ATM",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/960319697107",
   "img": "",
   "ship": 0.0
  },
