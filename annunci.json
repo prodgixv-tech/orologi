@@ -40,22 +40,6 @@
   "ship": 6.5
  },
  {
-  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Argento",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960211131578",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Colore Nero",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960211075758",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector EX-20 orologio blu WR 10 ATM quarzo cronografo allarme con scatola",
   "price": 21.5,
   "src": "eBay",
@@ -78,6 +62,14 @@
   "url": "https://www.ebay.it/itm/900135230773",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Orologio Swatch Quartz",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138014541245",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Certificato Pietre Preziose In Bianco Tissot T71.3.129.11",
@@ -342,6 +334,14 @@
   "url": "https://www.ebay.it/itm/134356840358",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Orologio Casio in Acciaio Inox - Water Resistant",
+  "price": 24.62,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138014520864",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Lorus Chronograph Uomo Cronografo 24 Ore Quarzo Analogico calibro Seiko V654",
@@ -1964,22 +1964,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257893901298",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Artist Blue Pasta GG138",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257893897363",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Artist Flowers GK207",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257893896052",
   "img": "",
   "ship": 0.0
  },
