@@ -928,6 +928,14 @@
   "ship": 5.0
  },
  {
+  "t": "Bulova lady watch mechanical 6CL2",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/356448570614",
+  "img": "",
+  "ship": 5.41
+ },
+ {
   "t": "Casio Alarm Chrono Unisex Digitale acciaio inox argento sveglia cronografo",
   "price": 31.9,
   "src": "eBay",
@@ -1988,14 +1996,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/801044457629",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Cassa Bulova",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920265372918",
   "img": "",
   "ship": 0.0
  },
