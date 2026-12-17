@@ -40,22 +40,6 @@
   "ship": 6.5
  },
  {
-  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Argento",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960211131578",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Colore Nero",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960211075758",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector EX-20 orologio blu WR 10 ATM quarzo cronografo allarme con scatola",
   "price": 21.5,
   "src": "eBay",
@@ -392,28 +376,12 @@
   "ship": 0.0
  },
  {
-  "t": "Coppia Di Orologi Casio MQ-24-1BLDF  MQ-24-7B2LDF Al Quarzo Neri In Resina",
-  "price": 25.66,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137936775714",
-  "img": "",
-  "ship": 5.0
- },
- {
   "t": "Fossil blue uomo orologio",
   "price": 26.29,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/117481477929",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Swatch Swiss clearly gent orologio da polso al quarzo trasparente scheletrato",
-  "price": 26.6,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366873218680",
-  "img": "",
-  "ship": 7.0
  },
  {
   "t": "TISSOT- GARANZIA  INTERNAZIONALE CON LIBRETTI - USATA",
@@ -662,14 +630,6 @@
   "url": "https://www.ebay.it/itm/206210669970",
   "img": "",
   "ship": 9.36
- },
- {
-  "t": "Orologio VAMP blu (no citizen bulova)",
-  "price": 29.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227665962241",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Orologio Festina F16762 Usato Con Batteria Da Sostituire",
@@ -968,14 +928,6 @@
   "ship": 5.0
  },
  {
-  "t": "Bulova lady watch mechanical 6CL2",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/356448570614",
-  "img": "",
-  "ship": 5.41
- },
- {
   "t": "Casio Alarm Chrono Unisex Digitale acciaio inox argento sveglia cronografo",
   "price": 31.9,
   "src": "eBay",
@@ -1054,14 +1006,6 @@
   "url": "https://www.ebay.it/itm/940072777896",
   "img": "",
   "ship": 9.36
- },
- {
-  "t": "Sector X-Pander Sport Cardio",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/178450281583",
-  "img": "",
-  "ship": 9.4
  },
  {
   "t": "Orologio da polso Fossil ES-2995",
@@ -2048,6 +1992,14 @@
   "ship": 0.0
  },
  {
+  "t": "Cassa Bulova",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920265372918",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Bulova Le Marquand 98004 Quarzo Analogico Acciaio Data 30m Bianco Bicolore",
   "price": 42.3,
   "src": "eBay",
@@ -2664,14 +2616,6 @@
   "ship": 0.0
  },
  {
-  "t": "LORUS WATCH BY SEIKO MENS VD57-X204 STAINLESS STEEL BRACELET CHRONOGRAPH GENUINE",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/158057678780",
-  "img": "",
-  "ship": 2.0
- },
- {
   "t": "Bulova Super Seville Quartz Eta 555.415",
   "price": 47.5,
   "src": "eBay",
@@ -2800,14 +2744,6 @@
   "ship": 8.0
  },
  {
-  "t": "Orologio Festina Azzurro ",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/177300303376",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Cronografo Sector  190 3251948045 In  Buone Condizioni Ben Conservato",
   "price": 47.5,
   "src": "eBay",
@@ -2928,6 +2864,30 @@
   "ship": 9.4
  },
  {
+  "t": "Swatch Surb 101",
+  "price": 49.58,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206763563872",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Casio MTP-B145D-2A2VEF Orologio Quarzo Analogico Blu Acciaio Data WR 50m",
+  "price": 49.58,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128247555938",
+  "img": "",
+  "ship": 5.0
+ },
+ {
+  "t": "festina orologio uomo",
+  "price": 49.58,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/306589771202",
+  "img": "",
+  "ship": 5.0
+ },
+ {
   "t": "Orologio Festina",
   "price": 49.63,
   "src": "eBay",
@@ -2942,6 +2902,14 @@
   "url": "https://www.ebay.it/itm/206657647063",
   "img": "",
   "ship": 6.9
+ },
+ {
+  "t": "Casio Edifice Orologio Uomo Cronografo Quarzo Acciaio Inox Nero Argento",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377659914441",
+  "img": "",
+  "ship": 0.0
  },
  {
   "t": "Orologi promozionali SECTOR ",
