@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Orologi eBay da 20 a 50 €</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f5f0;--card:#fff;--tx:#1d1d1b;--mut:#6b6a66;--bd:#e4e1d8;--acc:#1d1d1b;--acctx:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#141413;--card:#1e1e1c;--tx:#f1efe8;--mut:#a3a199;--bd:#2f2f2c;--acc:#f1efe8;--acctx:#141413}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#141413;--card:#1e1e1c;--tx:#f1efe8;--mut:#a3a199;--bd:#2f2f2c;--acc:#f1efe8;--acctx:#141413}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.4}
+header{padding:32px 20px 8px;max-width:1100px;margin:0 auto}
+h1{margin:0 0 6px;font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
+header p{margin:0;color:var(--mut)}
+.bar{max-width:1100px;margin:0 auto;padding:16px 20px 8px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:999px;font-size:14px;cursor:pointer}
+select{margin-left:auto;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:14px}
+.ship{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ship input{flex:1;min-width:160px;max-width:320px}
+.note{max-width:1100px;margin:0 auto;padding:0 20px 12px;color:var(--mut);font-size:13px;min-height:1em}
+.grid{max-width:1100px;margin:0 auto;padding:0 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:120px;padding:14px;border-radius:14px;color:#fff;text-decoration:none;background:#0b2a6b}
+.card:hover{filter:brightness(1.12)}
+.src{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.9}
+.ttl{font-size:14px;font-weight:600;line-height:1.25}
+.pr{font-size:22px;font-weight:800}
+.sh{font-size:12px;opacity:.9}
+.empty{grid-column:1/-1;color:var(--mut);padding:24px 0}
+.brandsec{max-width:1100px;margin:0 auto;padding:0 20px 24px}
+.brandsec h2{font-size:18px;margin:0 0 4px}
+.brandsec p{margin:0 0 12px;color:var(--mut);font-size:14px}
+.brands{display:flex;flex-wrap:wrap;gap:8px}
+.brands a{text-decoration:none;display:inline-block;background:#0b2a6b;color:#fff;border-color:#0b2a6b}
+footer{max-width:1100px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Orologi eBay da 20 a 50 €</h1>
+<p>Tocca un riquadro per aprire l’annuncio su eBay.</p>
+</header>
+<div class="bar">
+<div class="ship"><label for="sl">Spedizione fino a <b id="sv">15 €</b></label><input id="sl" type="range" min="0" max="30" step="1" value="15"></div>
+<select id="ord"><option value="asc">Prezzo: dal più basso</option><option value="desc">Prezzo: dal più alto</option></select>
+</div>
+<p class="note" id="note"></p>
+<main class="grid" id="grid"></main>
+<section class="brandsec"><h2>Cerca per marca su eBay (20-50 €, oggetti in Italia)</h2><p>Si apre la ricerca già pronta, sempre aggiornata.</p><div class="brands" id="brands"></div></section>
+<footer>I prezzi e la disponibilità possono cambiare: controlla sempre sul sito dell’annuncio.</footer>
+<script>
+// ===== MODIFICA QUI =====
+// Annunci eBay inseriti a mano: {t:"titolo",price:25,src:"eBay",url:"https://www.ebay.it/itm/...",img:"",ship:5}
+// ship = costo di spedizione in euro, oppure null se non lo conosci.
+// Gli altri annunci arrivano in automatico da annunci.json (lo scrive lo script).
+const WATCHES=[
+];
+// ========================
+let ord="asc",maxShip=15;
+const grid=document.getElementById("grid"),sl=document.getElementById("sl"),sv=document.getElementById("sv"),note=document.getElementById("note"),ordSel=document.getElementById("ord");
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function euro(n){return String(n).replace(".",",")}
+function render(){
+ sv.textContent=maxShip>=30?"qualsiasi":maxShip+" €";
+ const list=WATCHES.filter(w=>maxShip>=30||(w.ship!==null&&w.ship!==undefined&&w.ship<=maxShip)).sort((a,b)=>ord==="asc"?a.price-b.price:b.price-a.price);
+ const hid=WATCHES.filter(w=>maxShip<30&&(w.ship===null||w.ship===undefined)).length;
+ note.textContent=hid?hid+(hid===1?" annuncio nascosto perché la spedizione non è indicata.":" annunci nascosti perché la spedizione non è indicata."):"";
+ grid.innerHTML=list.length?list.map(w=>'<a class="card" href="'+esc(w.url)+'" target="_blank" rel="noopener noreferrer"><span class="src">eBay</span><span class="ttl">'+esc(w.t)+'</span><span class="pr">'+euro(w.price)+' €</span><span class="sh">'+(w.st?esc(w.st):(w.ship===null||w.ship===undefined)?'spedizione da verificare':'+ '+euro(w.ship)+' € sped.')+'</span></a>').join(""):'<p class="empty">Nessun annuncio con questi filtri al momento. Prova ad alzare la spedizione o usa i pulsanti qui sotto.</p>';
+}
+sl.oninput=()=>{maxShip=+sl.value;render()};
+ordSel.onchange=()=>{ord=ordSel.value;render()};
+const BR=["Casio","Seiko","Festina","Maserati","Tissot","Swatch","Sector","Bulova","Citizen","Fossil"];
+document.getElementById("brands").innerHTML=BR.map(b=>'<a class="chip" href="https://www.ebay.it/sch/i.html?_nkw='+encodeURIComponent(b+" orologio")+'&_udlo=20&_udhi=50&LH_PrefLoc=1" target="_blank" rel="noopener noreferrer">'+b+'</a>').join("");
+fetch("annunci.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{WATCHES.push(...d);render()}).catch(()=>{});
+render();
+</script>
+</body>
+</html>
