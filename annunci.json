@@ -968,14 +968,6 @@
   "ship": 6.0
  },
  {
-  "t": "Swatch Yuri GG118",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147723174056",
-  "img": "",
-  "ship": 7.0
- },
- {
   "t": "Orologio BULOVA Anni'80",
   "price": 31.9,
   "src": "eBay",
@@ -1300,6 +1292,22 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257897805499",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Swatch Scuba 200 Barrier Reef",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/880214986247",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Orologio Swatch Irony Chrono",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/880214977982",
   "img": "",
   "ship": 0.0
  },
