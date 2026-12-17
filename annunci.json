@@ -40,6 +40,14 @@
   "ship": 6.5
  },
  {
+  "t": "Swatch Beat Orologio  da polso digitale cassa argento/nera lunetta argento/nera",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/960315990951",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Sector EX-20 orologio blu WR 10 ATM quarzo cronografo allarme con scatola",
   "price": 21.5,
   "src": "eBay",
@@ -864,14 +872,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Beat Orologio  da polso digitale cassa argento/nera lunetta argento/nera",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960315990951",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector No Limits 370 orologio quarzo analogico nero acciaio 50m indicatore 24h",
   "price": 31.9,
   "src": "eBay",
@@ -1094,14 +1094,6 @@
   "url": "https://www.ebay.it/itm/227565198511",
   "img": "",
   "ship": 13.0
- },
- {
-  "t": "Swatch A Escola GK333 Quartz Swiss Made analogico blu multicolore con scatola",
-  "price": 32.61,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128255303945",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Swatch Two orologio quarzo analogico con data, plastica giallo rosso",
@@ -1964,6 +1956,14 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257893901298",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Swatch Artist Blue Pasta GG138",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257893897363",
   "img": "",
   "ship": 0.0
  },
