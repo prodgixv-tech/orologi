@@ -96,6 +96,14 @@
   "ship": 5.0
  },
  {
+  "t": "Swatch Scuba S231 orologio quarzo analogico nero lunetta gialla WR 200m.",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/860238233113",
+  "img": "",
+  "ship": 5.0
+ },
+ {
   "t": "Fossil Orologio da polso al quarzo acciaio inox argento",
   "price": 21.5,
   "src": "eBay",
@@ -500,14 +508,6 @@
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/147727392494",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Swatch Scuba S231 orologio quarzo analogico nero lunetta gialla WR 200m.",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860238233113",
   "img": "",
   "ship": 5.0
  },
@@ -1216,14 +1216,6 @@
   "ship": 5.0
  },
  {
-  "t": "Swatch Chrono Navy Berry SCR100",
-  "price": 36.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198862364060",
-  "img": "",
-  "ship": 4.7
- },
- {
   "t": "Orologio Vagary by Citizen Aqua39 1012-S092523 Unisex Uomo Quarzo Acciaio 37mm",
   "price": 36.06,
   "src": "eBay",
@@ -1454,14 +1446,6 @@
   "url": "https://www.ebay.it/itm/168929597481",
   "img": "",
   "ship": 7.76
- },
- {
-  "t": "Orologio Seiko DX",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128248029812",
-  "img": "",
-  "ship": 7.9
  },
  {
   "t": "Sector Sport 185 Alutek Orologio al  Quarzo Analogico Blu Quadrante Bianco",
@@ -2460,6 +2444,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257899093984",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Orologio Swatch Skin Irony \"Skinbrushed\" (Ref. SYXS102) Ultrapiatto",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128249437997",
   "img": "",
   "ship": 0.0
  },
