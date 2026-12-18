@@ -32,6 +32,14 @@
   "ship": 6.5
  },
  {
+  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Argento",
+  "price": 21.49,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/960211131578",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Swatch Beat Orologio  da polso digitale cassa argento/nera lunetta argento/nera",
   "price": 21.5,
   "src": "eBay",
@@ -62,6 +70,14 @@
   "url": "https://www.ebay.it/itm/900135230773",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Casio Illuminator Orologio digitale quarzo acciaio inox argento nero cronografo",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/800965620577",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Orologio Swatch Quartz",
@@ -366,14 +382,6 @@
   "url": "https://www.ebay.it/itm/237112279794",
   "img": "",
   "ship": 7.0
- },
- {
-  "t": "Casio Illuminator Orologio digitale quarzo acciaio inox argento nero cronografo",
-  "price": 24.62,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800965620577",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Orologio Casio A168 Digitale Acciaio Argento Alarm Chrono Illuminator",
@@ -788,14 +796,6 @@
   "price": 30.86,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/376984147797",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Swatch Irony Chrono YCS101, batteria nuova",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/138015540115",
   "img": "",
   "ship": 8.0
  },
@@ -1720,14 +1720,6 @@
   "ship": 6.0
  },
  {
-  "t": "Orologio Casio Edifice EF-310 Quadrante Rosso Acciaio Uomo Quarzo WR 100M",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860236414195",
-  "img": "",
-  "ship": 5.22
- },
- {
   "t": "Sector Expander Orologio uomo quarzo analogico-digitale nero/oro WR 50m",
   "price": 41.26,
   "src": "eBay",
@@ -2006,6 +1998,14 @@
   "url": "https://www.ebay.it/itm/236600464359",
   "img": "",
   "ship": 7.0
+ },
+ {
+  "t": "SEIKO KINETIC  SQ.50 Quarzo",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/398164461076",
+  "img": "",
+  "ship": 7.76
  },
  {
   "t": "Vagary Citizen Lady Quartz Bianco 1432-10094-1 - NOS",
