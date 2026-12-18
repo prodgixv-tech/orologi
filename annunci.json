@@ -32,14 +32,6 @@
   "ship": 6.5
  },
  {
-  "t": "Casio Orologio Elettronico Digitale A Led Con Striscia Di Acciaio - Argento",
-  "price": 21.49,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960211131578",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch Beat Orologio  da polso digitale cassa argento/nera lunetta argento/nera",
   "price": 21.5,
   "src": "eBay",
@@ -920,6 +912,14 @@
   "ship": 0.0
  },
  {
+  "t": "orologio Fossil - TM 6289",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920269550917",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Fossil Twist Orologio uomo automatico acciaio nero quadrante argento 50m",
   "price": 31.9,
   "src": "eBay",
@@ -1396,14 +1396,6 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/175585522799",
-  "img": "",
-  "ship": 5.0
- },
- {
-  "t": "Swatch Irony YCS4039AG Cronografo Data Quarzo Acciaio Quadrante Giallo/Blu",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/940162172270",
   "img": "",
   "ship": 5.0
  },
@@ -2416,6 +2408,14 @@
   "ship": 9.4
  },
  {
+  "t": "Orologio Casio Collection MTP-1302D-7BVDF – Completo di Scatola e Garanzia",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128258405807",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Casio MTP-1302D-1A2VDF Orologio Uomo Quarzo WR 50m Data Acciaio Nero",
   "price": 47.5,
   "src": "eBay",
@@ -2492,6 +2492,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257895232543",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Vagary by Citizen orologio quarzo acciaio, quadrante bianco, data, 50m, box",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920268403626",
   "img": "",
   "ship": 0.0
  },
@@ -2628,14 +2636,6 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/137710309980",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Vagary by Citizen orologio quarzo acciaio, quadrante bianco, data, 50m, box",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920268403626",
   "img": "",
   "ship": 8.0
  },
