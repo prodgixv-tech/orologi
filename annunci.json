@@ -1048,6 +1048,14 @@
   "ship": 9.36
  },
  {
+  "t": "Sector X-Pander Sport Cardio",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/178450281583",
+  "img": "",
+  "ship": 9.4
+ },
+ {
   "t": "Orologio da polso Fossil ES-2995",
   "price": 31.9,
   "src": "eBay",
@@ -2726,21 +2734,5 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
- },
- {
-  "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
-  "price": 49.99,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206657647063",
-  "img": "",
-  "ship": 6.9
- },
- {
-  "t": "Orologi promozionali SECTOR ",
-  "price": 50.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800632594429",
-  "img": "",
-  "ship": 9.4
  }
 ]
