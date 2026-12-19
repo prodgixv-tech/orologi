@@ -1456,14 +1456,6 @@
   "ship": 6.5
  },
  {
-  "t": "Swatch Chrono \"Sa Majesté Velours\"  SCK405",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257896092111",
-  "img": "",
-  "ship": 6.9
- },
- {
   "t": "Swatch Touch SURW100 orologio digitale quarzo touchscreen bianco 3 ATM",
   "price": 37.1,
   "src": "eBay",
@@ -1710,6 +1702,14 @@
   "url": "https://www.ebay.it/itm/820216740333",
   "img": "",
   "ship": 5.0
+ },
+ {
+  "t": "Swatch Club Watch 99 GZ155G Quartz Swiss Made blu con scatola",
+  "price": 40.01,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/128255299491",
+  "img": "",
+  "ship": 0.0
  },
  {
   "t": "Casio G-SHOCK GA-400GB nero/oro quarzo analogico-digitale 200 m antiurto box",
@@ -1998,6 +1998,14 @@
   "url": "https://www.ebay.it/itm/236600464359",
   "img": "",
   "ship": 7.0
+ },
+ {
+  "t": "SEIKO KINETIC  SQ.50 Quarzo",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/398164461076",
+  "img": "",
+  "ship": 7.76
  },
  {
   "t": "Vagary Citizen Lady Quartz Bianco 1432-10094-1 - NOS",
