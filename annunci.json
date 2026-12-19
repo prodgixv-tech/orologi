@@ -520,6 +520,14 @@
   "ship": 4.67
  },
  {
+  "t": "Swatch Scuba Freeride",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840234178243",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Orologio Uomo Casio MRW-200H Subacqueo 100M Analogico Nero Day Date Quarzo",
   "price": 26.7,
   "src": "eBay",
@@ -968,6 +976,14 @@
   "ship": 5.0
  },
  {
+  "t": "Bulova lady watch mechanical 6CL2",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/356448570614",
+  "img": "",
+  "ship": 5.41
+ },
+ {
   "t": "Casio Alarm Chrono Unisex Digitale acciaio inox argento sveglia cronografo",
   "price": 31.9,
   "src": "eBay",
@@ -1046,14 +1062,6 @@
   "url": "https://www.ebay.it/itm/940072777896",
   "img": "",
   "ship": 9.36
- },
- {
-  "t": "Sector X-Pander Sport Cardio",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/178450281583",
-  "img": "",
-  "ship": 9.4
  },
  {
   "t": "Orologio da polso Fossil ES-2995",
@@ -1598,6 +1606,14 @@
   "url": "https://www.ebay.it/itm/177833016418",
   "img": "",
   "ship": 5.8
+ },
+ {
+  "t": "Swatch Gent GN718 “Sir Blue”  NOS!",
+  "price": 38.14,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/860247201107",
+  "img": "",
+  "ship": 0.0
  },
  {
   "t": "Swatch Chrono Timeless Zone ",
@@ -2492,14 +2508,6 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/880203170361",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Musicall Olympic Legend Katarina Witt SLZ105",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895242041",
   "img": "",
   "ship": 0.0
  },
