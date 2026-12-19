@@ -592,6 +592,14 @@
   "ship": 9.4
  },
  {
+  "t": "Swatch Scuba 200 Captain Nemo SDB101 Funzionante",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/307342535216",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Fossil  Blue 40 Mm Acciaio Ref. AM 3291",
   "price": 26.7,
   "src": "eBay",
@@ -1860,38 +1868,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257899089179",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Pop And Glory Ippolytos PMZ103",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895201061",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Gent And Glory Atlanta Laurels GZ145",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895190998",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch Scuba And Glory Thalassion SDZ102",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895180432",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Swatch And Glory  Konnos GZ147",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257895178259",
   "img": "",
   "ship": 0.0
  },
