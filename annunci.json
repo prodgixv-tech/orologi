@@ -320,14 +320,6 @@
   "ship": 7.0
  },
  {
-  "t": "Casio Sport SGW-200-1V Digitale Running Contapassi",
-  "price": 23.58,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366865952718",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Orologio Festina 6251",
   "price": 23.58,
   "src": "eBay",
@@ -1600,14 +1592,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Chrono Timeless Zone ",
-  "price": 38.14,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198866044101",
-  "img": "",
-  "ship": 4.8
- },
- {
   "t": "Casio Quartz Orologio da polso quarzo analogico resina nero quadrante bianco",
   "price": 38.63,
   "src": "eBay",
@@ -1912,6 +1896,14 @@
   "ship": 0.0
  },
  {
+  "t": "Sector 290 Uomo Quarzo Analogico Acciaio 100m Giorno Data Quadrante Blu",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138019582993",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Bulova Le Marquand 98004 Quarzo Analogico Acciaio Data 30m Bianco Bicolore",
   "price": 42.3,
   "src": "eBay",
@@ -1998,6 +1990,14 @@
   "url": "https://www.ebay.it/itm/236600464359",
   "img": "",
   "ship": 7.0
+ },
+ {
+  "t": "SEIKO KINETIC  SQ.50 Quarzo",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/398164461076",
+  "img": "",
+  "ship": 7.76
  },
  {
   "t": "Vagary Citizen Lady Quartz Bianco 1432-10094-1 - NOS",
@@ -2488,12 +2488,28 @@
   "ship": 0.0
  },
  {
+  "t": "Sector Expander Quarzo Analogico-Digitale Acciaio 100m Cronografo GMT Blu",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138019587905",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Vagary by Citizen orologio quarzo acciaio, quadrante bianco, data, 50m, box",
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/920268403626",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "LORUS WATCH BY SEIKO MENS VD57-X204 STAINLESS STEEL BRACELET CHRONOGRAPH GENUINE",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/158057678780",
+  "img": "",
+  "ship": 2.0
  },
  {
   "t": "Bulova Super Seville Quartz Eta 555.415",
@@ -2652,6 +2668,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
