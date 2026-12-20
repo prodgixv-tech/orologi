@@ -1200,14 +1200,6 @@
   "ship": 4.0
  },
  {
-  "t": "Casio Data Bank DBC-32 digitale quarzo calcolatrice resina nero con scatola",
-  "price": 33.98,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/237262181010",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Casio MRW-200H Orologio uomo quarzo analogico WR 100m giorno/data nero blu",
   "price": 33.98,
   "src": "eBay",
@@ -2598,6 +2590,14 @@
   "url": "https://www.ebay.it/itm/277986724535",
   "img": "",
   "ship": 6.9
+ },
+ {
+  "t": "Orologio Casio G Shock GA 710 nero oro rosa funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/147691579879",
+  "img": "",
+  "ship": 7.0
  },
  {
   "t": "Orologio Festina",
