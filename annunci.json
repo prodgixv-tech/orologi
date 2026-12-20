@@ -1664,6 +1664,14 @@
   "ship": 0.0
  },
  {
+  "t": "Orologio Fossil",
+  "price": 39.18,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840235439760",
+  "img": "",
+  "ship": 5.22
+ },
+ {
   "t": "Casio AE-1200WH digitale World Time Illuminator WR 100 m 5 allarmi resina nero",
   "price": 39.7,
   "src": "eBay",
@@ -2198,14 +2206,6 @@
   "url": "https://www.ebay.it/itm/227618360250",
   "img": "",
   "ship": 8.5
- },
- {
-  "t": "Swatch Chrono Jelly Stag SCK104 ",
-  "price": 44.38,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198866005440",
-  "img": "",
-  "ship": 4.8
  },
  {
   "t": "Orologio Festina Mod. 16169 Titan",
