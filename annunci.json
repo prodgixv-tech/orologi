@@ -1032,6 +1032,14 @@
   "ship": 6.0
  },
  {
+  "t": "SWATCH, orologio automatico meccanico SWATCH",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138020780383",
+  "img": "",
+  "ship": 6.0
+ },
+ {
   "t": "Sector Dual Time orologio polso blu quarzo analogico-digitale con cronografo",
   "price": 31.9,
   "src": "eBay",
@@ -2032,6 +2040,14 @@
   "ship": 7.0
  },
  {
+  "t": "SEIKO KINETIC  SQ.50 Quarzo",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/398164461076",
+  "img": "",
+  "ship": 7.76
+ },
+ {
   "t": "Vagary Citizen Lady Quartz Bianco 1432-10094-1 - NOS",
   "price": 42.3,
   "src": "eBay",
@@ -2782,13 +2798,5 @@
   "url": "https://www.ebay.it/itm/800632594429",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Orologio digitale sportivo Tested by Sector Group – Blu, nuovo in blister NUOVO",
-  "price": 50.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147737249408",
-  "img": "",
-  "ship": 10.0
  }
 ]
