@@ -888,6 +888,14 @@
   "ship": 12.0
  },
  {
+  "t": "Casio Dw6900",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206780999261",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Casio Pro Trek Orologio Made In Japan",
   "price": 31.9,
   "src": "eBay",
@@ -1100,14 +1108,6 @@
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267873990234",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Casio MTP-1183 Quartz orologio analogico con data, acciaio bicolore 50 m",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407375078273",
   "img": "",
   "ship": 10.0
  },
@@ -1630,14 +1630,6 @@
   "url": "https://www.ebay.it/itm/128206950816",
   "img": "",
   "ship": 7.0
- },
- {
-  "t": "Casio MD-707 Orologio Quarzo 200 m Day-Date Acciaio Nero con Scatola",
-  "price": 39.18,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960225161183",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Citizen Quartz 539608",
@@ -2192,6 +2184,14 @@
   "ship": 10.0
  },
  {
+  "t": "Casio Bp 100",
+  "price": 43.38,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206781007512",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "festina orologio uomo",
   "price": 43.41,
   "src": "eBay",
@@ -2440,14 +2440,6 @@
   "ship": 0.0
  },
  {
-  "t": "CASIO EDIFICE Orologio Uomo Analogico Digitale 10 Year Battery WR100M Acciaio",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267849102263",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Festina Mod. F16394",
   "price": 47.5,
   "src": "eBay",
@@ -2624,14 +2616,6 @@
   "ship": 8.0
  },
  {
-  "t": "Cronografo Sector  190 3251948045 In  Buone Condizioni Ben Conservato",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137710309980",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Cronografo Sector 150 Multifunzione In Alluminio",
   "price": 47.5,
   "src": "eBay",
@@ -2672,26 +2656,10 @@
   "ship": 10.0
  },
  {
-  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227392515372",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Orologio Digitale Sportivo Sector Expander – Nero/Arancione con Scatola",
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/237156035104",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "CITIZEN Automatic 8200 A  Azzurro Day-date",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267788248297",
   "img": "",
   "ship": 10.0
  },
@@ -2766,5 +2734,21 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
+  "price": 49.99,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206657647063",
+  "img": "",
+  "ship": 6.9
+ },
+ {
+  "t": "Orologio Vagary by Citizen Batteria nuova Nero Azzurro Silicone WR10 con Scatola",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377680016631",
+  "img": "",
+  "ship": 7.9
  }
 ]
