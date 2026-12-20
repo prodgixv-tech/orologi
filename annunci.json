@@ -40,6 +40,14 @@
   "ship": 6.5
  },
  {
+  "t": "Casio 2784 MTP-1308 WR 50m",
+  "price": 20.43,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407430624991",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Swatch Irony YCS410GX Orologio cronografo quarzo analogico 42mm bianco nero",
   "price": 21.5,
   "src": "eBay",
@@ -1102,14 +1110,6 @@
   "url": "https://www.ebay.it/itm/168317913316",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Casio 2784 MTP-1308 WR 50m",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407430624991",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Casio Illuminator 5640W digitale quarzo Illuminazione 50m acciaio argento",
@@ -2534,6 +2534,14 @@
   "url": "https://www.ebay.it/itm/920268403626",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "LORUS WATCH BY SEIKO MENS VD57-X204 STAINLESS STEEL BRACELET CHRONOGRAPH GENUINE",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/158057678780",
+  "img": "",
+  "ship": 2.0
  },
  {
   "t": "Bulova Super Seville Quartz Eta 555.415",
