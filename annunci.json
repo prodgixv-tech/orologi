@@ -1440,6 +1440,14 @@
   "ship": 5.5
  },
  {
+  "t": "Coppia casse Swatch Scuba Happy Fish e Gent 91",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138020018745",
+  "img": "",
+  "ship": 6.0
+ },
+ {
   "t": "Seiko 5 7009 Kit Case, Dial, Hands, Glass",
   "price": 37.1,
   "src": "eBay",
@@ -2660,6 +2668,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/237156035104",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "CITIZEN Automatic 8200 A  Azzurro Day-date",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/267788248297",
   "img": "",
   "ship": 10.0
  },
