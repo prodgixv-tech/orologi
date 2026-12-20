@@ -1848,14 +1848,6 @@
   "ship": 7.78
  },
  {
-  "t": "Swatch Chrono Black Friday SCB100",
-  "price": 42.29,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198865986008",
-  "img": "",
-  "ship": 4.8
- },
- {
   "t": "Orologio Digitale Sector",
   "price": 42.29,
   "src": "eBay",
@@ -1958,6 +1950,14 @@
   "url": "https://www.ebay.it/itm/327489405478",
   "img": "",
   "ship": 5.0
+ },
+ {
+  "t": "Orologio Swatch numeri grandi",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840235390622",
+  "img": "",
+  "ship": 5.22
  },
  {
   "t": "Orologio Festina Nuovo",
