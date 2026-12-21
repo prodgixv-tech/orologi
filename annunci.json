@@ -1128,14 +1128,6 @@
   "ship": 10.0
  },
  {
-  "t": "Seiko 2x Quartz Rotti Nn Funzionanti",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257898218461",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "movimento tissot Lady Funzionante  Da Revisionare  709-2",
   "price": 31.9,
   "src": "eBay",
@@ -2692,6 +2684,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
