@@ -1456,6 +1456,14 @@
   "ship": 5.2
  },
  {
+  "t": "Cronografo Sector 320",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/147738379753",
+  "img": "",
+  "ship": 5.2
+ },
+ {
   "t": "Orologio Sector Expander 90 - Sportivo Nero e Giallo",
   "price": 37.1,
   "src": "eBay",
@@ -1502,14 +1510,6 @@
   "url": "https://www.ebay.it/itm/168929597481",
   "img": "",
   "ship": 7.76
- },
- {
-  "t": "Sector Sport 185 Alutek Orologio al  Quarzo Analogico Blu Quadrante Bianco",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137725183857",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "FOSSIL Orologio  NATE JR1353 Cronografo Acciaio Nero - PARI AL NUOVO ",
@@ -1752,6 +1752,14 @@
   "ship": 6.0
  },
  {
+  "t": "Orologio  Sector unisex usato",
+  "price": 41.26,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/307345985679",
+  "img": "",
+  "ship": 5.5
+ },
+ {
   "t": "Orologio Sector ADV 1000 cronografo allarme uomo",
   "price": 41.26,
   "src": "eBay",
@@ -1968,7 +1976,7 @@
   "ship": 0.0
  },
  {
-  "t": "Casio MTP-B145D-2A2VEF quarzo analogico blu acciaio WR 50m data box",
+  "t": "Casio MTP-B145D-2A2VEF quarzo analogico blu acciaio data box. nuovo,perfetto.",
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/377749583773",
