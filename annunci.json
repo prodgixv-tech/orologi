@@ -592,14 +592,6 @@
   "ship": 5.0
  },
  {
-  "t": "Swatch Aquachrono SBB107 Stearing Unit -raro-",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147730298994",
-  "img": "",
-  "ship": 5.2
- },
- {
   "t": "Vetro Festina F6663/2",
   "price": 26.7,
   "src": "eBay",
@@ -1448,14 +1440,6 @@
   "ship": 5.0
  },
  {
-  "t": "Swatch Aquachrono SBB101 Space Chill",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147730294594",
-  "img": "",
-  "ship": 5.2
- },
- {
   "t": "Cronografo Sector 320",
   "price": 37.1,
   "src": "eBay",
@@ -1812,6 +1796,14 @@
   "price": 41.26,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227496490307",
+  "img": "",
+  "ship": 9.4
+ },
+ {
+  "t": "Orologio Citizen gold",
+  "price": 41.26,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/336792221707",
   "img": "",
   "ship": 9.4
  },
