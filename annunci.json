@@ -1224,6 +1224,14 @@
   "ship": 0.0
  },
  {
+  "t": "swatch new gent suos112 ocean blue",
+  "price": 36.06,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407450485990",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Fossil Blue CH-2457 Uomo quarzo cronografo acciaio inox 100 m data",
   "price": 36.29,
   "src": "eBay",
@@ -1492,14 +1500,6 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/198870871056",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Swatch Scuba SDC102 orologio quarzo analogico trasparente 200 m Swiss Made",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/198870863312",
   "img": "",
   "ship": 10.0
  },
@@ -1868,6 +1868,14 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/177352585901",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Swatch Rund Um Die Uhr (Unesco)GZ153",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257910719838",
   "img": "",
   "ship": 0.0
  },
