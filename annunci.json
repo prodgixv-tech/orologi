@@ -632,6 +632,14 @@
   "ship": 5.9
  },
  {
+  "t": "OROLOGIO FESTINA EXTRA LA CHAUX DE FONDS 17 RUBINI DA REVISIONARE",
+  "price": 27.74,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257910790136",
+  "img": "",
+  "ship": 6.0
+ },
+ {
   "t": "JIANGYABIAO OROLOGIO UOMO 36 MM - Movimento al Quarzo Citizen",
   "price": 27.9,
   "src": "eBay",
@@ -1860,14 +1868,6 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/801059794178",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Orologio FESTINA Classic Tank Quartz 35,5mm. - 00s -Good Condition- Modern Watch",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/177352585901",
   "img": "",
   "ship": 0.0
  },
