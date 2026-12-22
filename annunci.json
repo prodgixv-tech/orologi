@@ -1640,6 +1640,14 @@
   "ship": 5.0
  },
  {
+  "t": "Festina Extra La Chaux De Fonds anni 40/50",
+  "price": 40.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/960261689165",
+  "img": "",
+  "ship": 12.0
+ },
+ {
   "t": "Swatch Club Watch 99 GZ155G Quartz Swiss Made blu con scatola",
   "price": 40.01,
   "src": "eBay",
@@ -1758,14 +1766,6 @@
   "url": "https://www.ebay.it/itm/336527965178",
   "img": "",
   "ship": 10.0
- },
- {
-  "t": "festina cronografo",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128210635901",
-  "img": "",
-  "ship": 15.0
  },
  {
   "t": "Orologio Fossil Decker Nero  Cronografo",
