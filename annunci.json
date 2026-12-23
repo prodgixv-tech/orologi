@@ -96,14 +96,6 @@
   "ship": 0.0
  },
  {
-  "t": "Casio Illuminator Orologio digitale quarzo acciaio inox argento nero cronografo",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800965620577",
-  "img": "",
-  "ship": 4.67
- },
- {
   "t": "Orologio Swatch Quartz",
   "price": 21.5,
   "src": "eBay",
@@ -928,6 +920,14 @@
   "ship": 3.0
  },
  {
+  "t": "Casio Poseidon PNM-100 Orologio Quarzo Acciaio WR 100m Quadrante Bianco Oro",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/860259955455",
+  "img": "",
+  "ship": 4.0
+ },
+ {
   "t": "Swatch orologio Cronografo quarzo timeless zone SCN104 Swiss Made",
   "price": 31.9,
   "src": "eBay",
@@ -1728,14 +1728,6 @@
   "ship": 7.0
  },
  {
-  "t": "orologio marca Alba Seiko al quarzo funzionante",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/188511712043",
-  "img": "",
-  "ship": 9.0
- },
- {
   "t": "Orologio Seiko Quartz Da Polso",
   "price": 41.26,
   "src": "eBay",
@@ -1748,6 +1740,14 @@
   "price": 41.26,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227496490307",
+  "img": "",
+  "ship": 9.4
+ },
+ {
+  "t": "Orologio Citizen gold",
+  "price": 41.26,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/336792221707",
   "img": "",
   "ship": 9.4
  },
