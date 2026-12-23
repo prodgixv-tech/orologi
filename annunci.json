@@ -1224,6 +1224,14 @@
   "ship": 5.0
  },
  {
+  "t": "Casio G-SHOCK GA-2100-1A3ER Quarzo Ana-Digi WR 200m Nero/Verde Box",
+  "price": 35.02,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/267861353116",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Orologio Vagary by Citizen Aqua39 1012-S092523 Unisex Uomo Quarzo Acciaio 36mm",
   "price": 36.06,
   "src": "eBay",
@@ -1614,14 +1622,6 @@
   "url": "https://www.ebay.it/itm/168922383326",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Casio G-SHOCK GA-2100-1A3ER Quarzo Ana-Digi WR 200m Nero/Verde Box",
-  "price": 39.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267861353116",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Orologio Casio Digitale W-218H-1AVEF Nero Illuminator Unisex Scatola Originale",
@@ -2638,6 +2638,14 @@
   "url": "https://www.ebay.it/itm/820121453599",
   "img": "",
   "ship": 8.5
+ },
+ {
+  "t": "Casio F-91W limited edition The Legend of Zelda",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/327523477456",
+  "img": "",
+  "ship": 9.0
  },
  {
   "t": "Orologio Sector No Limits 195 in Alluminio R3253195145",
