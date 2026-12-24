@@ -1672,14 +1672,6 @@
   "ship": 12.0
  },
  {
-  "t": "Swatch Club Watch 99 GZ155G Quartz Swiss Made blu con scatola",
-  "price": 40.01,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128255299491",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Casio G-SHOCK GA-400GB nero/oro quarzo analogico-digitale 200 m antiurto box",
   "price": 40.22,
   "src": "eBay",
@@ -2072,6 +2064,14 @@
   "ship": 8.0
  },
  {
+  "t": "Casio F-91W limited edition The Legend of Zelda",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/327523477456",
+  "img": "",
+  "ship": 9.0
+ },
+ {
   "t": "Orologio Uomo Seiko Acciao Inox",
   "price": 42.3,
   "src": "eBay",
@@ -2339,7 +2339,7 @@
   "t": "Sector 650 orologio quarzo acciaio, quadrante nero, lunetta nera 100m",
   "price": 45.0,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/840228293152",
+  "url": "https://www.ebay.it/itm/840246707536",
   "img": "",
   "ship": 0.0
  },
@@ -2686,14 +2686,6 @@
   "url": "https://www.ebay.it/itm/820121453599",
   "img": "",
   "ship": 8.5
- },
- {
-  "t": "Casio F-91W limited edition The Legend of Zelda",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/327523477456",
-  "img": "",
-  "ship": 9.0
  },
  {
   "t": "Orologio Sector No Limits 195 in Alluminio R3253195145",
