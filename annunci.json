@@ -896,14 +896,6 @@
   "ship": 0.0
  },
  {
-  "t": "Casio Alarm Chrono orologio digitale quarzo allarme cronografo nylon verde",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/307302738357",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch Fun Scuba SUGB102 “Dolphin Whistle” Usato!",
   "price": 31.9,
   "src": "eBay",
@@ -998,6 +990,14 @@
   "url": "https://www.ebay.it/itm/860167624424",
   "img": "",
   "ship": 5.0
+ },
+ {
+  "t": "Orologio Casio W-215H digitale, sveglia cronometro luce, 5 bar, funzionante",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227676479935",
+  "img": "",
+  "ship": 5.22
  },
  {
   "t": "Bulova lady watch mechanical 6CL2",
@@ -1142,6 +1142,14 @@
   "url": "https://www.ebay.it/itm/117575740637",
   "img": "",
   "ship": 13.0
+ },
+ {
+  "t": "Orologio Casio Nuovo Mai Usato",
+  "price": 32.84,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377761709897",
+  "img": "",
+  "ship": 4.9
  },
  {
   "t": "Genuine Seiko Strap 20mm DB70BP Made In Japan X1",
@@ -1352,22 +1360,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Scuba 200 Barrier Reef",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880214986247",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Orologio Swatch Irony Chrono",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/880214977982",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Bulova Chronograph C860715 Orologio Quarzo Cronografo Data Blu Acciaio 3 ATM",
   "price": 37.1,
   "src": "eBay",
@@ -1486,14 +1478,6 @@
   "url": "https://www.ebay.it/itm/287778806163",
   "img": "",
   "ship": 6.5
- },
- {
-  "t": "Swatch Touch SURW100 orologio digitale quarzo touchscreen bianco 3 ATM",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366902782502",
-  "img": "",
-  "ship": 7.0
  },
  {
   "t": "Vagary by Citizen Orologio Uomo Sportivo Nero Giallo WR 10 Bar",
@@ -2676,6 +2660,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/128241866300",
+  "img": "",
+  "ship": 8.0
+ },
+ {
+  "t": "Orologio Festina Azzurro ",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/177300303376",
   "img": "",
   "ship": 8.0
  },
