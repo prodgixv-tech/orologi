@@ -2264,14 +2264,6 @@
   "ship": 6.0
  },
  {
-  "t": "Swatch Gent Quartz unisex analogico cassa trasparente quadrante testo fiori",
-  "price": 44.38,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860241229131",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Seiko Quartz 8227-8000 Uomo quarzo analogico quadrante oro cassa acciaio",
   "price": 44.63,
   "src": "eBay",
@@ -2558,6 +2550,14 @@
   "url": "https://www.ebay.it/itm/226959549288",
   "img": "",
   "ship": 4.0
+ },
+ {
+  "t": "Swatch Scuba BLUE MOON",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840244286058",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Swatch Scuba Jelly Bubbles",
