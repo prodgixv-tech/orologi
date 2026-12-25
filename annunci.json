@@ -2656,6 +2656,14 @@
   "ship": 8.0
  },
  {
+  "t": "Orologio Festina Azzurro ",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/177300303376",
+  "img": "",
+  "ship": 8.0
+ },
+ {
   "t": "Cronografo Sector 150 Multifunzione In Alluminio",
   "price": 47.5,
   "src": "eBay",
@@ -2752,6 +2760,14 @@
   "ship": 0.0
  },
  {
+  "t": "Casio G-SHOCK GA-110 con scatola e documenti",
+  "price": 48.44,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/801068693602",
+  "img": "",
+  "ship": 5.3
+ },
+ {
   "t": "Sector Orologio Uomo Quarzo Analogico Acciaio Inox Quadrante Blu Datario",
   "price": 48.59,
   "src": "eBay",
@@ -2784,14 +2800,6 @@
   "ship": 9.4
  },
  {
-  "t": "Casio G-SHOCK GA-110 con scatola e documenti",
-  "price": 49.48,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801068693602",
-  "img": "",
-  "ship": 5.3
- },
- {
   "t": "Casio MTP-B145D-2A2VEF Orologio Quarzo Analogico Blu Acciaio Data WR 50m",
   "price": 49.58,
   "src": "eBay",
@@ -2814,14 +2822,6 @@
   "url": "https://www.ebay.it/itm/860256978296",
   "img": "",
   "ship": 5.22
- },
- {
-  "t": "Orologio Festina",
-  "price": 49.63,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206093270163",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
