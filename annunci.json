@@ -1,13 +1,5 @@
 [
  {
-  "t": "Seiko 6139-7002 Watch Case with case ring – Used – Sold As-Is",
-  "price": 20.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800764966107",
-  "img": "",
-  "ship": 9.9
- },
- {
   "t": "TISSOT - GARANZIA INTERNAZIONALE CON LIBRETTI -  USATA *",
   "price": 20.42,
   "src": "eBay",
@@ -94,14 +86,6 @@
   "url": "https://www.ebay.it/itm/900135230773",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Orologio Swatch Quartz",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/138014541245",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "Swatch Irony Scuba 200 YDS4007AG quarzo analogico alluminio 200m nero",
@@ -624,6 +608,14 @@
   "ship": 9.0
  },
  {
+  "t": "Orologio Festina F16476",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/168947644020",
+  "img": "",
+  "ship": 9.4
+ },
+ {
   "t": "Casio MTP-1302P Orologio Quarzo Analogico WR 50 m Data Bicolore Acciaio/Oro",
   "price": 26.7,
   "src": "eBay",
@@ -884,6 +876,14 @@
   "price": 31.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/168904263388",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Casio Alarm Chrono orologio digitale quarzo allarme cronografo nylon verde",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/307302738357",
   "img": "",
   "ship": 0.0
  },
@@ -1224,14 +1224,6 @@
   "ship": 9.4
  },
  {
-  "t": "orologio uomo usato Fossil Am4232 Cassa 38mm ",
-  "price": 34.71,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/389246970652",
-  "img": "",
-  "ship": 9.8
- },
- {
   "t": "CITIZEN AUTOMATICO anni \"70 ",
   "price": 35.02,
   "src": "eBay",
@@ -1478,14 +1470,6 @@
   "url": "https://www.ebay.it/itm/168943215902",
   "img": "",
   "ship": 7.76
- },
- {
-  "t": "Sector Sport 185 Alutek Orologio al  Quarzo Analogico Blu Quadrante Bianco",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137725183857",
-  "img": "",
-  "ship": 8.0
  },
  {
   "t": "FOSSIL Orologio  NATE JR1353 Cronografo Acciaio Nero - PARI AL NUOVO ",
@@ -1944,14 +1928,6 @@
   "ship": 0.0
  },
  {
-  "t": "Orologio Vagary by Citizen",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336791122613",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Orologio Fossil da Uomo al Quarzo",
   "price": 42.3,
   "src": "eBay",
@@ -2192,6 +2168,14 @@
   "ship": 15.0
  },
  {
+  "t": "Bulova Le Marwuand Quartz",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/168947644711",
+  "img": "",
+  "ship": 15.0
+ },
+ {
   "t": "Fossil Big Tic JR-7859 Usato",
   "price": 43.29,
   "src": "eBay",
@@ -2334,14 +2318,6 @@
   "url": "https://www.ebay.it/itm/147646526883",
   "img": "",
   "ship": 5.5
- },
- {
-  "t": "CITIZEN CRONOGRAFO",
-  "price": 45.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407211975074",
-  "img": "",
-  "ship": 9.4
  },
  {
   "t": "Sector 185 orologio uomo cronografo quarzo blu 100m tachimetro R3253577001",
@@ -2656,14 +2632,6 @@
   "ship": 8.0
  },
  {
-  "t": "Orologio Festina Azzurro ",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/177300303376",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Cronografo Sector 150 Multifunzione In Alluminio",
   "price": 47.5,
   "src": "eBay",
@@ -2768,6 +2736,14 @@
   "ship": 9.4
  },
  {
+  "t": "Swatch Lady Sun LB125 NOS",
+  "price": 49.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407455295141",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "SECTOR EXPANDER 90 OROLOGIO QUARTZ ANALOGICO ACCIAIO WR 10 ATM NATO NYLON",
   "price": 49.0,
   "src": "eBay",
@@ -2822,5 +2798,29 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
+  "price": 49.99,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206657647063",
+  "img": "",
+  "ship": 6.9
+ },
+ {
+  "t": "Orologio Vagary by Citizen Batteria nuova Nero Azzurro Silicone WR10 con Scatola",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377680016631",
+  "img": "",
+  "ship": 7.9
+ },
+ {
+  "t": "Orologio digitale sportivo Tested by Sector Group – Blu, nuovo in blister NUOVO",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/147737249408",
+  "img": "",
+  "ship": 10.0
  }
 ]
