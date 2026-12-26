@@ -1840,14 +1840,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Be Mine GK291",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257910688592",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector 290 Uomo Quarzo Analogico Acciaio 100m Giorno Data Quadrante Blu",
   "price": 42.3,
   "src": "eBay",
@@ -2110,6 +2102,14 @@
   "url": "https://www.ebay.it/itm/366130909127",
   "img": "",
   "ship": 9.9
+ },
+ {
+  "t": "Swatch New Gent Non Slip SUOB121 41mm Nero Blu Arancio",
+  "price": 43.34,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407458783735",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Swatch Originals Gent Turquoise Bay GK103",
