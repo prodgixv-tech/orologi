@@ -1688,14 +1688,6 @@
   "ship": 0.0
  },
  {
-  "t": "Sector No Limits quarzo, data, lunetta girevole uni ref. R3251.117.024",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/377752610107",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Orologio  Sector unisex usato",
   "price": 41.26,
   "src": "eBay",
@@ -2440,14 +2432,6 @@
   "ship": 0.0
  },
  {
-  "t": "orologio Festina uomo",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/267643760470",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector Expander Quarzo Analogico-Digitale Acciaio 100m Cronografo GMT Blu",
   "price": 47.5,
   "src": "eBay",
@@ -2614,6 +2598,14 @@
   "url": "https://www.ebay.it/itm/177300303376",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/820121453599",
+  "img": "",
+  "ship": 8.5
  },
  {
   "t": "Sector SGE 600 Orologio Uomo Quarzo Analogico Acciaio Quadrante Argento Datario",
