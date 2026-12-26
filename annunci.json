@@ -1728,14 +1728,6 @@
   "ship": 9.4
  },
  {
-  "t": "Orologio Citizen gold",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/336792221707",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio Festina Placato Oro 6 Micron",
   "price": 41.26,
   "src": "eBay",
@@ -1838,14 +1830,6 @@
   "url": "https://www.ebay.it/itm/286390947462",
   "img": "",
   "ship": 9.99
- },
- {
-  "t": "Orologio Casio AEQ-110W-1A2VDF nuovo con scatola",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900128755989",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Orologio Festina Titanio Quarzo Analogico.",
@@ -2560,6 +2544,14 @@
   "ship": 6.5
  },
  {
+  "t": "CASIO ILLUMINATOR MWA-10",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227678913400",
+  "img": "",
+  "ship": 6.9
+ },
+ {
   "t": "FESTINA  Rettangolare Dual time F6624. Batteria Funzionante",
   "price": 47.5,
   "src": "eBay",
@@ -2598,14 +2590,6 @@
   "url": "https://www.ebay.it/itm/177300303376",
   "img": "",
   "ship": 8.0
- },
- {
-  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820121453599",
-  "img": "",
-  "ship": 8.5
  },
  {
   "t": "Sector SGE 600 Orologio Uomo Quarzo Analogico Acciaio Quadrante Argento Datario",
