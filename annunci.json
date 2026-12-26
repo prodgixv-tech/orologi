@@ -248,14 +248,6 @@
   "ship": 5.11
  },
  {
-  "t": "Swatch Gent Artist Special Climax GZ254",
-  "price": 22.54,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407457763510",
-  "img": "",
-  "ship": 4.67
- },
- {
   "t": "Tissot 41-42040 Cassa Orologio Plaque AU Watch Tissot 30mm",
   "price": 22.54,
   "src": "eBay",
@@ -398,6 +390,14 @@
   "url": "https://www.ebay.it/itm/168276566988",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Swatch Originals Gent Green Jelly GJ701",
+  "price": 25.66,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407458219218",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Swatch Gent Grana Tech GP146 Rosso Trasparente Funzionante 34mm Swiss Made",
@@ -726,14 +726,6 @@
   "url": "https://www.ebay.it/itm/128269996030",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Swatch New Gent Brown Rebel SUOC700",
-  "price": 29.82,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407457728932",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "Orologio Sector Expander  Ex-28 Analogico/Digitale Nero-Rosso Nus  Mai indossato",
@@ -1150,14 +1142,6 @@
   "url": "https://www.ebay.it/itm/167252996912",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Swatch Originals Gent Black Dial Minimal",
-  "price": 33.98,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407457743662",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "Swatch Chrono Plastic Black Efficiency SUSB400",
@@ -2444,6 +2428,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/298217614105",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "orologio Festina uomo",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/267643760470",
   "img": "",
   "ship": 0.0
  },
