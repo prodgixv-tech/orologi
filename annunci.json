@@ -16,14 +16,6 @@
   "ship": 8.9
  },
  {
-  "t": "Seiko 7N22-8A00 orologio quarzo analogico datario oro quadrante bianco",
-  "price": 20.43,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147737457802",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Quadrante Tissot In Metallo Diametro 30mm",
   "price": 20.43,
   "src": "eBay",
@@ -46,14 +38,6 @@
   "url": "https://www.ebay.it/itm/407430624991",
   "img": "",
   "ship": 10.0
- },
- {
-  "t": "Orologio Uomo Seiko 17 Jewels Carica manuale.",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147737432082",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Sector EX-20 orologio blu WR 10 ATM quarzo cronografo allarme con scatola",
@@ -1304,14 +1288,6 @@
   "ship": 0.0
  },
  {
-  "t": "orologio Festina uomo. Confezione originale. Acquistato nel 2024. Modello F20425",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/377765952067",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Timberland Orologio polso 13328J no tissot In ottime condizioni e Funzionante.",
   "price": 37.1,
   "src": "eBay",
@@ -2184,6 +2160,14 @@
   "ship": 9.4
  },
  {
+  "t": "Swatch Swiss Made Orologio quarzo analogico quadrante grigio maglia milanese",
+  "price": 43.8,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377766324946",
+  "img": "",
+  "ship": 6.0
+ },
+ {
   "t": "Casio Collection Men AE-1200WH-1CVEF Orologio digitale da uomo",
   "price": 43.91,
   "src": "eBay",
@@ -2448,10 +2432,10 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch CAPACITOR a energia solare Swiss Made resistente acqua",
+  "t": "orologio Festina uomo",
   "price": 47.5,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/377752022110",
+  "url": "https://www.ebay.it/itm/267643760470",
   "img": "",
   "ship": 0.0
  },
@@ -2604,6 +2588,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/128241866300",
+  "img": "",
+  "ship": 8.0
+ },
+ {
+  "t": "Orologio Festina Azzurro ",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/177300303376",
   "img": "",
   "ship": 8.0
  },
