@@ -760,14 +760,6 @@
   "ship": 0.0
  },
  {
-  "t": "swatch orologio quarzo swiss made blu/verde giorno data ref 2966 con box",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407458192228",
-  "img": "",
-  "ship": 4.67
- },
- {
   "t": "Genuine Tissot 2401 watch movement, Hamilton Dial & Crown Balance seems ok",
   "price": 30.86,
   "src": "eBay",
@@ -1142,14 +1134,6 @@
   "url": "https://www.ebay.it/itm/167252996912",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Swatch Chrono Plastic Black Efficiency SUSB400",
-  "price": 33.98,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407457718910",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "Swatch Gent Sixty Three Lui GM703",
@@ -2670,6 +2654,14 @@
   "url": "https://www.ebay.it/itm/206650170435",
   "img": "",
   "ship": 12.0
+ },
+ {
+  "t": "Casio A100WE-1A Argento Orologio Digitale Unisex Acciaio Inossidabile",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920297821514",
+  "img": "",
+  "ship": 12.9
  },
  {
   "t": "Casio G-Shock G7900 3194 nero",
