@@ -2464,14 +2464,6 @@
   "ship": 4.67
  },
  {
-  "t": "orologio sector",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257917965727",
-  "img": "",
-  "ship": 5.0
- },
- {
   "t": "SECTOR No Limits 370 quarzo 39mm acciaio rete quadrante bianco data 50m",
   "price": 47.5,
   "src": "eBay",
@@ -2590,6 +2582,14 @@
   "url": "https://www.ebay.it/itm/177300303376",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/820121453599",
+  "img": "",
+  "ship": 8.5
  },
  {
   "t": "Sector 850 Orologio quarzo acciaio quadrante blu 100 m data R3253500035",
