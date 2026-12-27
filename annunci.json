@@ -368,14 +368,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Originals Gent Green Jelly GJ701",
-  "price": 25.66,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407458219218",
-  "img": "",
-  "ship": 4.67
- },
- {
   "t": "2010 Swatch Spob702 Black Rebel Watch | orologio funzionante",
   "price": 25.66,
   "src": "eBay",
@@ -774,6 +766,14 @@
   "url": "https://www.ebay.it/itm/137978317456",
   "img": "",
   "ship": 7.0
+ },
+ {
+  "t": "Swatch wheel animal",
+  "price": 30.86,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/820532854302",
+  "img": "",
+  "ship": 7.8
  },
  {
   "t": "Orologio Festina",
