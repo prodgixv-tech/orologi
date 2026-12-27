@@ -1,5 +1,13 @@
 [
  {
+  "t": "Seiko 6139-7002 Watch Case with case ring – Used – Sold As-Is",
+  "price": 20.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/800764966107",
+  "img": "",
+  "ship": 9.9
+ },
+ {
   "t": "TISSOT - GARANZIA INTERNAZIONALE CON LIBRETTI -  USATA *",
   "price": 20.42,
   "src": "eBay",
@@ -222,14 +230,6 @@
   "url": "https://www.ebay.it/itm/900191624992",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "​Swatch Gent \"Croque Monsieur\"",
-  "price": 22.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/287812035029",
-  "img": "",
-  "ship": 5.0
  },
  {
   "t": "Casio Alarm Chrono orologio digitale quarzo allarme cronografo WR oro metallo",
@@ -1352,6 +1352,14 @@
   "ship": 4.67
  },
  {
+  "t": "Swatch Perroquet",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840253902588",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Swatch Scuba 200 Scuba 200 quarzo analogico 200m plastica con custodia",
   "price": 37.1,
   "src": "eBay",
@@ -2176,6 +2184,14 @@
   "ship": 8.5
  },
  {
+  "t": "Swatch Bermudas GK 133",
+  "price": 44.38,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840253969706",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Orologio Festina Mod. 16169 Titan",
   "price": 44.38,
   "src": "eBay",
@@ -2534,6 +2550,14 @@
   "url": "https://www.ebay.it/itm/800088980121",
   "img": "",
   "ship": 6.5
+ },
+ {
+  "t": "CASIO PHYS SPORT STR 101C ROSSO GRIGIO NOS",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227680040385",
+  "img": "",
+  "ship": 6.9
  },
  {
   "t": "CASIO ILLUMINATOR MWA-10",
