@@ -1416,14 +1416,6 @@
   "ship": 9.36
  },
  {
-  "t": "Orologio Fossil Arkitekt FS-4338 Dual Time",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/318647337203",
-  "img": "",
-  "ship": 9.36
- },
- {
   "t": "Orologio da polso maschile Festina della collezione Number 9",
   "price": 37.1,
   "src": "eBay",
@@ -1804,6 +1796,14 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/407366500514",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Orologio Philippe Starck Fossil",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/397383904087",
   "img": "",
   "ship": 0.0
  },
