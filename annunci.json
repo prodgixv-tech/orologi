@@ -432,6 +432,14 @@
   "ship": 10.0
  },
  {
+  "t": "TISSOT- GARANZIA  INTERNAZIONALE CON LIBRETTI - USATA",
+  "price": 26.6,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/295498816474",
+  "img": "",
+  "ship": 8.9
+ },
+ {
   "t": "Orologio Casio Edifice EF-126 acciaio quadrante nero",
   "price": 26.65,
   "src": "eBay",
@@ -1248,14 +1256,6 @@
   "ship": 0.0
  },
  {
-  "t": "Seiko 5 70093120 Orologio Uomo Automatico Analogico Acciaio Day-Date",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900207505710",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Festina Chronograph F16538 cronografo quarzo acciaio 10 ATM quadrante nero",
   "price": 37.1,
   "src": "eBay",
@@ -2051,7 +2051,7 @@
   "t": "Seiko Chronograph 7T32-7C60 quarzo bianco cronografo tachimetro data",
   "price": 42.3,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/168943028565",
+  "url": "https://www.ebay.it/itm/168956230207",
   "img": "",
   "ship": 15.0
  },
@@ -2360,6 +2360,14 @@
   "ship": 7.0
  },
  {
+  "t": "Sector orologio quarzo analogico cronografo acciaio WR200m argento nero data",
+  "price": 46.57,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227683644049",
+  "img": "",
+  "ship": 7.5
+ },
+ {
   "t": "Orologio da polso FOSSIL Verde ( Spedizione GRATUITA in ITALIA )",
   "price": 46.92,
   "src": "eBay",
@@ -2436,6 +2444,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/267643760470",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Swatch Gent-BMX GP103 - Nuovo",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/168956202579",
   "img": "",
   "ship": 0.0
  },
@@ -2584,14 +2600,6 @@
   "ship": 8.0
  },
  {
-  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/820121453599",
-  "img": "",
-  "ship": 8.5
- },
- {
   "t": "Sector 850 Orologio quarzo acciaio quadrante blu 100 m data R3253500035",
   "price": 47.5,
   "src": "eBay",
@@ -2636,6 +2644,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
