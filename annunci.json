@@ -1184,6 +1184,14 @@
   "ship": 5.0
  },
  {
+  "t": "Swatch Irony Tonality",
+  "price": 35.02,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/168956445451",
+  "img": "",
+  "ship": 5.0
+ },
+ {
   "t": "Orologio VAMP blu (no: Pilot Citizen Bulova Casio Tissot Seiko Festina)",
   "price": 36.0,
   "src": "eBay",
@@ -1395,7 +1403,7 @@
   "t": "Vagary by Citizen Orologio Uomo Sportivo Nero Giallo WR 10 Bar",
   "price": 37.1,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/168943215902",
+  "url": "https://www.ebay.it/itm/168956439404",
   "img": "",
   "ship": 7.76
  },
@@ -1808,6 +1816,14 @@
   "ship": 0.0
  },
  {
+  "t": "Citizen Quartz Orologio analogico placcato oro, quadrante bianco romani, 35 mm",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920305829432",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Citizen Dress Watch Unisex Quartz",
   "price": 42.3,
   "src": "eBay",
@@ -1830,6 +1846,14 @@
   "url": "https://www.ebay.it/itm/407366500514",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Swatch Irony cronografo quarzo cassa trasparente, quadrante grigio/bianco 39 mm",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/336966809844",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Casio MTP-B145D-2A2VEF quarzo analogico blu acciaio data box. nuovo,perfetto.",
@@ -2324,14 +2348,6 @@
   "price": 46.36,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257738490336",
-  "img": "",
-  "ship": 9.9
- },
- {
-  "t": "citizen miyota watch style militare chronograph 0S21 lot dial X2 super lumed",
-  "price": 46.36,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257738456103",
   "img": "",
   "ship": 9.9
  },
