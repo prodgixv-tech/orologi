@@ -240,6 +240,14 @@
   "ship": 5.11
  },
  {
+  "t": "Cassa Orologio Festina Suisse",
+  "price": 22.54,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/357324148350",
+  "img": "",
+  "ship": 3.0
+ },
+ {
   "t": "Tissot 41-42040 Cassa Orologio Plaque AU Watch Tissot 30mm",
   "price": 22.54,
   "src": "eBay",
@@ -630,14 +638,6 @@
   "url": "https://www.ebay.it/itm/206210669970",
   "img": "",
   "ship": 9.36
- },
- {
-  "t": "Orologio VAMP blu (no: Pilot Citizen Bulova Casio Tissot Seiko Festina)",
-  "price": 29.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227679659177",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Swatch Lady LK101 “Black Coral”  Usato!",
@@ -1416,6 +1416,14 @@
   "ship": 10.0
  },
  {
+  "t": "Orologio Fossil Lady",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/205935272167",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Seiko card garanzia originale in bianco",
   "price": 37.1,
   "src": "eBay",
@@ -1696,6 +1704,14 @@
   "ship": 5.0
  },
  {
+  "t": "Casio A178W Orologio digitale quarzo acciaio 30 m sveglia cronometro",
+  "price": 42.2,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407399372889",
+  "img": "",
+  "ship": 5.22
+ },
+ {
   "t": "Casio F-91W A158W Personalizzato Su Misura Custom Mod Anime Film Kit Collector",
   "price": 42.2,
   "src": "eBay",
@@ -1726,6 +1742,14 @@
   "url": "https://www.ebay.it/itm/168781498460",
   "img": "",
   "ship": 9.4
+ },
+ {
+  "t": "Orologio da polso Bulova quartz unisex",
+  "price": 42.29,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/286390947462",
+  "img": "",
+  "ship": 9.99
  },
  {
   "t": "Orologio Festina Titanio Quarzo Analogico.",
@@ -1788,6 +1812,14 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/407366500514",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Orologio Philippe Starck Fossil",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/397383904087",
   "img": "",
   "ship": 0.0
  },
@@ -2208,6 +2240,14 @@
   "ship": 9.4
  },
  {
+  "t": "Seiko automatico 17 jewels Hi-Beat 2206-7010 day-date quadrante blu acciaio",
+  "price": 45.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/168955326925",
+  "img": "",
+  "ship": 15.0
+ },
+ {
   "t": "Sector 185 orologio uomo cronografo quarzo blu 100m tachimetro R3253577001",
   "price": 45.13,
   "src": "eBay",
@@ -2262,6 +2302,22 @@
   "url": "https://www.ebay.it/itm/127677221386",
   "img": "",
   "ship": 7.5
+ },
+ {
+  "t": "citizen miyota watch chronograph 0S10 lot X2 dial super lumed",
+  "price": 46.36,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257738490336",
+  "img": "",
+  "ship": 9.9
+ },
+ {
+  "t": "citizen miyota watch style militare chronograph 0S21 lot dial X2 super lumed",
+  "price": 46.36,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257738456103",
+  "img": "",
+  "ship": 9.9
  },
  {
   "t": "Orologio Smartwatch da uomo di Fossil della collezione Sport",
@@ -2504,6 +2560,14 @@
   "ship": 8.0
  },
  {
+  "t": "Cronografo Sector 150 Multifunzione In Alluminio",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/820121453599",
+  "img": "",
+  "ship": 8.5
+ },
+ {
   "t": "Sector 850 Orologio quarzo acciaio quadrante blu 100 m data R3253500035",
   "price": 47.5,
   "src": "eBay",
@@ -2548,6 +2612,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
@@ -2606,6 +2678,14 @@
   "url": "https://www.ebay.it/itm/860221495752",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Swatch Chrono SCK100 quarzo Swiss Made cronografo UN 50th Anniversary",
+  "price": 48.55,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840258418823",
+  "img": "",
+  "ship": 5.0
  },
  {
   "t": "Sector Orologio Uomo Quarzo Analogico Acciaio Inox Quadrante Blu Datario",
@@ -2678,29 +2758,5 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
- },
- {
-  "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
-  "price": 49.99,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206657647063",
-  "img": "",
-  "ship": 6.9
- },
- {
-  "t": "Orologio Vagary by Citizen Batteria nuova Nero Azzurro Silicone WR10 con Scatola",
-  "price": 50.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/377680016631",
-  "img": "",
-  "ship": 7.9
- },
- {
-  "t": "Orologio digitale sportivo Tested by Sector Group – Blu, nuovo in blister NUOVO",
-  "price": 50.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/147737249408",
-  "img": "",
-  "ship": 10.0
  }
 ]
