@@ -672,20 +672,20 @@
   "ship": 0.0
  },
  {
+  "t": "Casio CA-505 orologio digitale al quarzo calcolatrice cronografo allarme",
+  "price": 29.82,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377752544318",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Swatch Chrono SCK100 quarzo Swiss Made cronografo UN 50th Anniversary",
   "price": 29.82,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/840258418823",
   "img": "",
   "ship": 5.0
- },
- {
-  "t": "Orologio Sector Expander  Ex-28 Analogico/Digitale Nero-Rosso Nus  Mai indossato",
-  "price": 29.82,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/137763199470",
-  "img": "",
-  "ship": 5.9
  },
  {
   "t": "Fossil BQ-9001 Orologio quarzo scheletrato acciaio argento 5 ATM",
@@ -840,6 +840,14 @@
   "ship": 0.0
  },
  {
+  "t": "Swatch Skin SVIK404 Orologio Quarzo Analogico Cassa Trasparente Oro Onde",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920308528491",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Sector - Chronostar Energy",
   "price": 31.9,
   "src": "eBay",
@@ -870,14 +878,6 @@
   "url": "https://www.ebay.it/itm/860259955455",
   "img": "",
   "ship": 4.0
- },
- {
-  "t": "Casio CA-505 orologio digitale al quarzo calcolatrice cronografo allarme",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/377752544318",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "Tissot T42.2.483.71 Orologio Quarzo Swiss Made quadrante bianco 22 mm",
@@ -2120,6 +2120,14 @@
   "ship": 15.0
  },
  {
+  "t": "SECTOR No Limits Orologio Uomo Cronografo Quarzo 44 mm Blu Acciaio 5 ATM",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/366905753264",
+  "img": "",
+  "ship": 15.0
+ },
+ {
   "t": "Bulova Le Marwuand Quartz",
   "price": 42.3,
   "src": "eBay",
@@ -2688,14 +2696,6 @@
   "ship": 10.0
  },
  {
-  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227392515372",
-  "img": "",
-  "ship": 10.0
- },
- {
   "t": "Orologio Digitale Sportivo Sector Expander – Nero/Arancione con Scatola",
   "price": 47.5,
   "src": "eBay",
@@ -2814,5 +2814,13 @@
   "url": "https://www.ebay.it/itm/860256978296",
   "img": "",
   "ship": 5.22
+ },
+ {
+  "t": "Orologio Festina",
+  "price": 49.63,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206093270163",
+  "img": "",
+  "ship": 8.0
  }
 ]
