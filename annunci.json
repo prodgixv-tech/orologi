@@ -272,14 +272,6 @@
   "ship": 5.0
  },
  {
-  "t": "Swatch Square SUBN106 “Lingering Night” Usato!",
-  "price": 23.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860264288317",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Genuine Bulova Caravelle RP watch movement parts. New Balance. ",
   "price": 23.58,
   "src": "eBay",
@@ -512,14 +504,6 @@
   "ship": 6.0
  },
  {
-  "t": "Orologio uomo da polso in acciaio Festina Classic F16374 funzionante",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/167636733173",
-  "img": "",
-  "ship": 6.0
- },
- {
   "t": "Midi Pop Swatch ROYALITY PMR102",
   "price": 26.7,
   "src": "eBay",
@@ -656,14 +640,6 @@
   "ship": 9.36
  },
  {
-  "t": "Swatch Lady LK101 “Black Coral”  Usato!",
-  "price": 29.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/860264399230",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Orologio Festina F16762 Usato Con Batteria Da Sostituire",
   "price": 29.38,
   "src": "eBay",
@@ -702,6 +678,14 @@
   "url": "https://www.ebay.it/itm/840258418823",
   "img": "",
   "ship": 5.0
+ },
+ {
+  "t": "Orologio Sector Expander  Ex-28 Analogico/Digitale Nero-Rosso Nus  Mai indossato",
+  "price": 29.82,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/137763199470",
+  "img": "",
+  "ship": 5.9
  },
  {
   "t": "Fossil BQ-9001 Orologio quarzo scheletrato acciaio argento 5 ATM",
@@ -1424,6 +1408,14 @@
   "ship": 7.76
  },
  {
+  "t": "Orologio Seiko Solar Titanium",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840261990828",
+  "img": "",
+  "ship": 8.0
+ },
+ {
   "t": "Sector Expander Orologio Digitale Quarzo Blu/Arancione WR100m R3251534001",
   "price": 37.1,
   "src": "eBay",
@@ -1670,14 +1662,6 @@
   "url": "https://www.ebay.it/itm/128231325142",
   "img": "",
   "ship": 7.0
- },
- {
-  "t": "orologio marca Alba Seiko al quarzo funzionante",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/188511712043",
-  "img": "",
-  "ship": 9.0
  },
  {
   "t": "Orologio Seiko Quartz Da Polso",
@@ -1932,6 +1916,14 @@
   "price": 42.3,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/327489405478",
+  "img": "",
+  "ship": 5.0
+ },
+ {
+  "t": "Orologio Solotempo Vagary by Citizen",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257788974420",
   "img": "",
   "ship": 5.0
  },
@@ -2403,7 +2395,7 @@
   "t": "Seiko 5 automatico 17 Jewels giorno/data, quadrante blu, ref 7009-8027",
   "price": 46.46,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/377758226072",
+  "url": "https://www.ebay.it/itm/377777316845",
   "img": "",
   "ship": 7.0
  },
@@ -2544,14 +2536,6 @@
   "ship": 5.0
  },
  {
-  "t": "Orologio Solotempo Vagary by Citizen",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257788974420",
-  "img": "",
-  "ship": 5.0
- },
- {
   "t": "Fossil orologio uomo cronografo quarzo nero acciaio 5 ATM BQ2167IE",
   "price": 47.5,
   "src": "eBay",
@@ -2566,6 +2550,14 @@
   "url": "https://www.ebay.it/itm/287694686943",
   "img": "",
   "ship": 5.22
+ },
+ {
+  "t": "Festina Chrono Bike 8978 Mens Quartz Chronograph Watch Date Steel 10 ATM",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227684836381",
+  "img": "",
+  "ship": 6.0
  },
  {
   "t": "Orologio Cronografo Uomo Sector Sport Watches Quadrante Bianco Pila Nuova",
