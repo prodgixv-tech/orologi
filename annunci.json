@@ -1480,14 +1480,6 @@
   "ship": 12.0
  },
  {
-  "t": "Seiko Perpetual Calendar ref.8F32-0020 quarzo acciaio quadrante nero 100m",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206755024852",
-  "img": "",
-  "ship": 15.0
- },
- {
   "t": "Orologio da polso uomo, Marca FESTINA, Buone condizioni, funzionante. ",
   "price": 37.62,
   "src": "eBay",
@@ -2700,6 +2692,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
+  "img": "",
+  "ship": 10.0
+ },
+ {
+  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
