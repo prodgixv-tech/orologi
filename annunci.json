@@ -376,14 +376,6 @@
   "ship": 5.5
  },
  {
-  "t": "Casio Quartz orologio polso quarzo analogico allarme cronografo bianco/argento",
-  "price": 25.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900135286042",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Orologio solo tempo Bimba Calypso Junior  Collection by Festina K5806/2 Rosa",
   "price": 25.66,
   "src": "eBay",
@@ -1158,6 +1150,14 @@
   "url": "https://www.ebay.it/itm/188457625436",
   "img": "",
   "ship": 9.0
+ },
+ {
+  "t": "Casio Orologio Unisex F-91W-1YEF orologio da polso",
+  "price": 33.98,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/287825559402",
+  "img": "",
+  "ship": 12.0
  },
  {
   "t": "Orologio Fossil",
@@ -2190,14 +2190,6 @@
   "url": "https://www.ebay.it/itm/236776468757",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Swatch Swiss Made Orologio quarzo analogico quadrante grigio maglia milanese",
-  "price": 43.8,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/377766324946",
-  "img": "",
-  "ship": 6.0
  },
  {
   "t": "Casio Collection Men AE-1200WH-1CVEF Orologio digitale da uomo",
