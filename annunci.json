@@ -64,18 +64,18 @@
   "ship": 0.0
  },
  {
-  "t": "Citizen Quartz orologio quarzo ana-digi rettangolare oro nero",
-  "price": 21.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900135230773",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch Irony IRONY DIAPHANE CHRONO orologio quarzo cronografo blu acciaio",
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/920300544634",
+  "img": "",
+  "ship": 4.67
+ },
+ {
+  "t": "Citizen Quartz orologio quarzo ana-digi rettangolare oro nero",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/900135230773",
   "img": "",
   "ship": 4.67
  },
@@ -237,7 +237,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900207021838",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "Casio A159WGE orologio digitale al quarzo oro, allarme cronografo luce WR",
@@ -325,7 +325,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/257898305697",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "TISSOT - GARANZIA INTERNAZIONALE CON LIBRETTI -  USATA",
@@ -432,14 +432,6 @@
   "ship": 8.99
  },
  {
-  "t": "Sector Orologio",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366790546409",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "orologio cronografo uomo usato Bulova Caravelle",
   "price": 26.7,
   "src": "eBay",
@@ -470,6 +462,14 @@
   "url": "https://www.ebay.it/itm/900209055591",
   "img": "",
   "ship": 4.0
+ },
+ {
+  "t": "Sector Orologio",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/366790546409",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Orologio Uomo Casio MRW-200H Subacqueo 100M Analogico Nero Day Date Quarzo",
@@ -688,20 +688,20 @@
   "ship": 0.0
  },
  {
-  "t": "Sector orologio uomo cronografo quarzo analogico acciaio quadrante nero",
-  "price": 30.86,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/960242308509",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector Expander R3251 Orologio Digitale Quarzo 100m Cronografo Sveglia",
   "price": 30.86,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/800899441140",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Sector orologio uomo cronografo quarzo analogico acciaio quadrante nero",
+  "price": 30.86,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/960242308509",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Genuine Tissot 2401 watch movement, Hamilton Dial & Crown Balance seems ok",
@@ -789,7 +789,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900207017393",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "Orologio uomo Festina - 16170.",
@@ -806,14 +806,6 @@
   "url": "https://www.ebay.it/itm/307267645084",
   "img": "",
   "ship": 12.0
- },
- {
-  "t": "Casio Dw6900",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206780999261",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "Casio Pro Trek Orologio Made In Japan",
@@ -862,6 +854,14 @@
   "url": "https://www.ebay.it/itm/860278550898",
   "img": "",
   "ship": 4.0
+ },
+ {
+  "t": "Casio Dw6900",
+  "price": 31.9,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206780999261",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Swatch Irony cronografo quarzo cassa trasparente, quadrante grigio/bianco 39 mm",
@@ -1525,7 +1525,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227647751017",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "Sector No Limits Solar Energy Orologio polso quarzo analogico data rosa box",
@@ -1616,14 +1616,6 @@
   "ship": 0.0
  },
  {
-  "t": "Casio G-SHOCK GA-400GB nero/oro quarzo analogico-digitale 200 m antiurto box",
-  "price": 40.22,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840189801635",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Tissot T-Touch 1^ Serie : Piastra Completa Cristalli Luquidi ",
   "price": 40.22,
   "src": "eBay",
@@ -1638,6 +1630,14 @@
   "url": "https://www.ebay.it/itm/960336739883",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Casio G-SHOCK GA-400GB nero/oro quarzo analogico-digitale 200 m antiurto box",
+  "price": 40.22,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/840189801635",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "OROLOGIO DA POLSO FOSSIL Blue BQ9307",
@@ -1872,14 +1872,6 @@
   "ship": 0.0
  },
  {
-  "t": "Swatch Posteitaliane GZ159 Swiss Made quarzo analogico blu con scatola",
-  "price": 42.3,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/900205159715",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Sector 290 Uomo Quarzo Analogico Acciaio 100m Giorno Data Quadrante Blu",
   "price": 42.3,
   "src": "eBay",
@@ -1910,6 +1902,14 @@
   "url": "https://www.ebay.it/itm/407366500514",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Swatch Posteitaliane GZ159 Swiss Made quarzo analogico blu con scatola",
+  "price": 42.3,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/900205159715",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Casio MTP-B145D-2A2VEF quarzo analogico blu acciaio data box. nuovo,perfetto.",
@@ -2173,7 +2173,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/801098905307",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "Fossil Big Tic JR-7859 Usato",
@@ -2205,7 +2205,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/206781007512",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "festina orologio uomo",
@@ -2469,7 +2469,7 @@
   "src": "eBay",
   "url": "https://www.ebay.it/itm/407374899071",
   "img": "",
-  "ship": 0.0
+  "ship": 4.67
  },
  {
   "t": "Orologio Festina F16389",
@@ -2492,14 +2492,6 @@
   "price": 47.49,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227681449861",
-  "img": "",
-  "ship": 0.0
- },
- {
-  "t": "Casio MTP-1302D-1A2VDF Orologio Uomo Quarzo WR 50m Data Acciaio Nero",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227647735480",
   "img": "",
   "ship": 0.0
  },
@@ -2558,6 +2550,14 @@
   "url": "https://www.ebay.it/itm/226959549288",
   "img": "",
   "ship": 4.0
+ },
+ {
+  "t": "Casio MTP-1302D-1A2VDF Orologio Uomo Quarzo WR 50m Data Acciaio Nero",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/227647735480",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Swatch Orologio Quarzo Analogico 30m Ref GK233 cassa trasparente multicolore",
@@ -2724,14 +2724,6 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/900132376096",
-  "img": "",
-  "ship": 10.0
- },
- {
-  "t": "Orologio Seiko Lorus Sports V654-8000 Cronografo 38mm Quarzo Funzionante",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227392515372",
   "img": "",
   "ship": 10.0
  },
