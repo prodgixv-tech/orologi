@@ -488,6 +488,14 @@
   "ship": 5.0
  },
  {
+  "t": "Swatch Take Off (Ref. GK114) Instrument Access",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920311751844",
+  "img": "",
+  "ship": 5.0
+ },
+ {
   "t": "Vetro Festina F6663/2",
   "price": 26.7,
   "src": "eBay",
@@ -1416,14 +1424,6 @@
   "ship": 7.76
  },
  {
-  "t": "Orologio Seiko Solar Titanium",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840261990828",
-  "img": "",
-  "ship": 8.0
- },
- {
   "t": "Sector Expander Orologio Digitale Quarzo Blu/Arancione WR100m R3251534001",
   "price": 37.1,
   "src": "eBay",
@@ -1774,6 +1774,14 @@
   "url": "https://www.ebay.it/itm/366899616457",
   "img": "",
   "ship": 5.99
+ },
+ {
+  "t": "OROLOGIO SECTOR EXPANDER - AD0943",
+  "price": 42.2,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/287826512331",
+  "img": "",
+  "ship": 6.9
  },
  {
   "t": "Wristwatch Maglie Orologio Swatch Irony Gold and Silver bands",
