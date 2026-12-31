@@ -920,14 +920,6 @@
   "ship": 5.22
  },
  {
-  "t": "Bulova lady watch mechanical 6CL2",
-  "price": 31.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/356448570614",
-  "img": "",
-  "ship": 5.41
- },
- {
   "t": "Casio Alarm Chrono Unisex Digitale acciaio inox argento sveglia cronografo",
   "price": 31.9,
   "src": "eBay",
@@ -1544,6 +1536,14 @@
   "ship": 0.0
  },
  {
+  "t": "Swatch Irony Medium Amplitude YLS1005",
+  "price": 39.18,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407468084106",
+  "img": "",
+  "ship": 4.67
+ },
+ {
   "t": "Orologio Fossil",
   "price": 39.18,
   "src": "eBay",
@@ -1654,6 +1654,14 @@
   "url": "https://www.ebay.it/itm/128277038968",
   "img": "",
   "ship": 0.0
+ },
+ {
+  "t": "Swatch Gent Explosion GM406",
+  "price": 41.26,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407468063680",
+  "img": "",
+  "ship": 4.67
  },
  {
   "t": "Orologio  Sector unisex usato",
@@ -1776,7 +1784,7 @@
   "ship": 5.99
  },
  {
-  "t": "OROLOGIO SECTOR EXPANDER - AD0943",
+  "t": "OROLOGIO SECTOR EXPANDER - AD0943 - CON SCATOLA ORIGINALE",
   "price": 42.2,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/287826512331",
@@ -2291,7 +2299,7 @@
   "t": "Sector 650 orologio quarzo acciaio, quadrante nero, lunetta nera 100m",
   "price": 45.0,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/840246707536",
+  "url": "https://www.ebay.it/itm/840264641472",
   "img": "",
   "ship": 0.0
  },
