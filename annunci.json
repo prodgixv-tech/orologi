@@ -144,6 +144,14 @@
   "ship": 8.0
  },
  {
+  "t": "Tasti Orologio Tissot T Touch ",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/286088980455",
+  "img": "",
+  "ship": 8.0
+ },
+ {
   "t": "Casio MQ-24 Orologio Unisex Quarzo Analogico Resina Nero Quadrante Bianco",
   "price": 21.5,
   "src": "eBay",
@@ -516,14 +524,6 @@
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/138028217527",
-  "img": "",
-  "ship": 8.0
- },
- {
-  "t": "Tasti Orologio Tissot T Touch ",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/286088980455",
   "img": "",
   "ship": 8.0
  },
