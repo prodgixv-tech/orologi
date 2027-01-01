@@ -272,14 +272,6 @@
   "ship": 5.11
  },
  {
-  "t": "Cassa Orologio Festina Suisse",
-  "price": 22.54,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/357324148350",
-  "img": "",
-  "ship": 3.0
- },
- {
   "t": "Tissot 41-42040 Cassa Orologio Plaque AU Watch Tissot 30mm",
   "price": 22.54,
   "src": "eBay",
@@ -1672,14 +1664,6 @@
   "ship": 4.67
  },
  {
-  "t": "Vagary by Citizen Orologio orologi Quarzo Analogico Rosa WR 10 ATM Acciaio",
-  "price": 40.95,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366905750914",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Fossil Cronografo Uomo al Quarzo Acciaio BQ2235 Quadrante Bianco/Blu 5 ATM",
   "price": 41.26,
   "src": "eBay",
@@ -2228,6 +2212,14 @@
   "price": 43.91,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/366885201492",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "Vagary by Citizen Orologio orologi Quarzo Analogico Rosa WR 10 ATM Acciaio",
+  "price": 44.17,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/366905750914",
   "img": "",
   "ship": 0.0
  },
@@ -2784,6 +2776,14 @@
   "ship": 7.0
  },
  {
+  "t": "Sector Expander 90 - Quarzo Analogico - Indici Luminosi Nero/Arancio",
+  "price": 48.54,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377632620078",
+  "img": "",
+  "ship": 10.0
+ },
+ {
   "t": "Sector Orologio Uomo Quarzo Analogico Acciaio Inox Quadrante Blu Datario",
   "price": 48.59,
   "src": "eBay",
@@ -2862,5 +2862,13 @@
   "url": "https://www.ebay.it/itm/860256978296",
   "img": "",
   "ship": 5.22
+ },
+ {
+  "t": "Orologio Festina",
+  "price": 49.63,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206093270163",
+  "img": "",
+  "ship": 8.0
  }
 ]
