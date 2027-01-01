@@ -256,6 +256,14 @@
   "ship": 5.11
  },
  {
+  "t": "Cassa Orologio Festina Suisse",
+  "price": 22.54,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/357324148350",
+  "img": "",
+  "ship": 3.0
+ },
+ {
   "t": "Tissot 41-42040 Cassa Orologio Plaque AU Watch Tissot 30mm",
   "price": 22.54,
   "src": "eBay",
@@ -1750,14 +1758,6 @@
   "url": "https://www.ebay.it/itm/336792221707",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Orologio Festina Placato Oro 6 Micron",
-  "price": 41.26,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840242623376",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Vagary by Citizen orologio uomo quarzo analogico datario 50m cassa nera blu",
