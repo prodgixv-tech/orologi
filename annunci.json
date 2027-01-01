@@ -539,7 +539,7 @@
   "t": "Orologio Festina F16476",
   "price": 26.7,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/168947644020",
+  "url": "https://www.ebay.it/itm/168961720735",
   "img": "",
   "ship": 9.4
  },
@@ -2155,7 +2155,7 @@
   "t": "Bulova Le Marwuand Quartz",
   "price": 42.3,
   "src": "eBay",
-  "url": "https://www.ebay.it/itm/168947644711",
+  "url": "https://www.ebay.it/itm/168961721339",
   "img": "",
   "ship": 15.0
  },
@@ -2504,6 +2504,14 @@
   "ship": 0.0
  },
  {
+  "t": "orologio Festina uomo",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/267643760470",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Swatch Gent-BMX GP103 - Nuovo",
   "price": 47.5,
   "src": "eBay",
@@ -2838,13 +2846,5 @@
   "url": "https://www.ebay.it/itm/860256978296",
   "img": "",
   "ship": 5.22
- },
- {
-  "t": "Orologio Festina",
-  "price": 49.63,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206093270163",
-  "img": "",
-  "ship": 8.0
  }
 ]
