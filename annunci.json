@@ -1424,6 +1424,14 @@
   "ship": 6.5
  },
  {
+  "t": "Mathey-Tissot Ref. 176568 Meccanico ",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407470608433",
+  "img": "",
+  "ship": 7.0
+ },
+ {
   "t": "Vagary by Citizen Orologio Uomo Sportivo Nero Giallo WR 10 Bar",
   "price": 37.1,
   "src": "eBay",
@@ -1500,14 +1508,6 @@
   "price": 38.35,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/227683289557",
-  "img": "",
-  "ship": 4.67
- },
- {
-  "t": "Casio PRO TREK PRT-40 1470 digitale quarzo bussola WR 100 m (10 ATM)",
-  "price": 38.58,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206804187295",
   "img": "",
   "ship": 4.67
  },
