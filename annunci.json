@@ -1584,14 +1584,6 @@
   "ship": 7.0
  },
  {
-  "t": "Citizen Quartz 539608",
-  "price": 39.18,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/128218633363",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Swatch Irony Medium Amplitude YLS1005",
   "price": 39.18,
   "src": "eBay",
@@ -2320,14 +2312,6 @@
   "ship": 5.99
  },
  {
-  "t": "Casio F-91W Personalizzato Custom Mod Tema Zelda Orologio Digitale Originale",
-  "price": 44.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366860029814",
-  "img": "",
-  "ship": 5.99
- },
- {
   "t": "Casio G-SHOCK GA-2100 analogico-digitale quarzo 200 m azzurro con box",
   "price": 45.0,
   "src": "eBay",
@@ -2358,6 +2342,14 @@
   "url": "https://www.ebay.it/itm/147646526883",
   "img": "",
   "ship": 5.5
+ },
+ {
+  "t": "CITIZEN CRONOGRAFO",
+  "price": 45.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407211975074",
+  "img": "",
+  "ship": 9.4
  },
  {
   "t": "Orologio digitale sportivo Tested by Sector Group – Blu, nuovo in blister NUOVO",
@@ -2800,6 +2792,14 @@
   "ship": 4.0
  },
  {
+  "t": "Casio G-Shock GA-100CF Camouflage Nero Modulo 5081",
+  "price": 48.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/801061763658",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Swatch Irony YGS4000AG orologio quarzo analogico oro nero gomma data",
   "price": 48.54,
   "src": "eBay",
@@ -2822,14 +2822,6 @@
   "url": "https://www.ebay.it/itm/227568407621",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Casio G-Shock GA-100CF Camouflage Nero Modulo 5081",
-  "price": 49.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/801061763658",
-  "img": "",
-  "ship": 0.0
  },
  {
   "t": "SECTOR EXPANDER 90 OROLOGIO QUARTZ ANALOGICO ACCIAIO WR 10 ATM NATO NYLON",
@@ -2902,6 +2894,14 @@
   "url": "https://www.ebay.it/itm/860256978296",
   "img": "",
   "ship": 5.22
+ },
+ {
+  "t": "SEIKO 5Y23-7040 GIORNO IN ITALIANO VEDI FOTO FONDELLO E LEGGI DESCRIZIONE",
+  "price": 49.58,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/138047823045",
+  "img": "",
+  "ship": 9.0
  },
  {
   "t": "Orologio Festina",
