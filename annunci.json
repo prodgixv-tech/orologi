@@ -16,6 +16,14 @@
   "ship": 8.9
  },
  {
+  "t": "Swatch Big Bold SB02B403 “Checkpoint Yellow” Usato!",
+  "price": 20.43,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/860286547894",
+  "img": "",
+  "ship": 0.0
+ },
+ {
   "t": "Swatch Irony YGS713 “Blackguard”  Usato!",
   "price": 20.43,
   "src": "eBay",
@@ -38,6 +46,14 @@
   "url": "https://www.ebay.it/itm/285897836485",
   "img": "",
   "ship": 4.29
+ },
+ {
+  "t": "Swatch Gent Gb729 “Pair”  Usato!",
+  "price": 20.43,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/860286597192",
+  "img": "",
+  "ship": 4.99
  },
  {
   "t": "Genuine Wittnauer 6FF watch movement = FHF 120 watch movement = Bulova 6AH.",
@@ -516,6 +532,14 @@
   "price": 26.7,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/317918610940",
+  "img": "",
+  "ship": 6.0
+ },
+ {
+  "t": "Orologio uomo da polso in acciaio Festina Classic F16374 funzionante",
+  "price": 26.7,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/167636733173",
   "img": "",
   "ship": 6.0
  },
@@ -2160,14 +2184,6 @@
   "ship": 0.0
  },
  {
-  "t": "Fossil Big Tic JR-7859 Usato",
-  "price": 43.29,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366130909127",
-  "img": "",
-  "ship": 9.9
- },
- {
   "t": "Swatch New Gent Non Slip SUOB121 41mm Nero Blu Arancio",
   "price": 43.34,
   "src": "eBay",
@@ -2308,14 +2324,6 @@
   "price": 44.9,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/366860174089",
-  "img": "",
-  "ship": 5.99
- },
- {
-  "t": "Casio F-91W Personalizzato Custom Mod Tema Zelda Orologio Digitale Originale",
-  "price": 44.9,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/366860029814",
   "img": "",
   "ship": 5.99
  },
@@ -2632,14 +2640,6 @@
   "ship": 6.0
  },
  {
-  "t": "Orologio da polso uomo Sector 200 Solotempo acciaio",
-  "price": 47.5,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/206596942020",
-  "img": "",
-  "ship": 6.0
- },
- {
   "t": "Fossil Blue BQ- 9235",
   "price": 47.5,
   "src": "eBay",
@@ -2910,6 +2910,14 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "SECTOR Expander ALUTEK EXP 150 Orologio Uomo Quarzo Acciaio Blu WR 100m Data",
+  "price": 49.99,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206657647063",
+  "img": "",
+  "ship": 6.9
  },
  {
   "t": "Orologio Swatch KAICCO SUSB406 cronografo 42mm nero blu",
