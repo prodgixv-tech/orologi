@@ -1,13 +1,5 @@
 [
  {
-  "t": "Seiko 6139-7002 Watch Case with case ring – Used – Sold As-Is",
-  "price": 20.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/800764966107",
-  "img": "",
-  "ship": 9.9
- },
- {
   "t": "TISSOT - GARANZIA INTERNAZIONALE CON LIBRETTI -  USATA *",
   "price": 20.42,
   "src": "eBay",
@@ -2360,14 +2352,6 @@
   "ship": 5.5
  },
  {
-  "t": "CITIZEN CRONOGRAFO",
-  "price": 45.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407211975074",
-  "img": "",
-  "ship": 9.4
- },
- {
   "t": "Orologio digitale sportivo Tested by Sector Group – Blu, nuovo in blister NUOVO",
   "price": 45.0,
   "src": "eBay",
@@ -2454,14 +2438,6 @@
   "url": "https://www.ebay.it/itm/127677221386",
   "img": "",
   "ship": 7.5
- },
- {
-  "t": "citizen miyota watch chronograph 0S10 lot X2 dial super lumed",
-  "price": 46.36,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/257738490336",
-  "img": "",
-  "ship": 9.9
  },
  {
   "t": "Orologio Smartwatch da uomo di Fossil della collezione Sport",
@@ -2934,5 +2910,21 @@
   "url": "https://www.ebay.it/itm/206093270163",
   "img": "",
   "ship": 8.0
+ },
+ {
+  "t": "Orologio Swatch KAICCO SUSB406 cronografo 42mm nero blu",
+  "price": 49.99,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/820541497823",
+  "img": "",
+  "ship": 6.99
+ },
+ {
+  "t": "Orologio Vagary by Citizen Batteria nuova Nero Azzurro Silicone WR10 con Scatola",
+  "price": 50.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/377680016631",
+  "img": "",
+  "ship": 7.9
  }
 ]
