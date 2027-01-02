@@ -504,14 +504,6 @@
   "ship": 6.0
  },
  {
-  "t": "Midi Pop Swatch ROYALITY PMR102",
-  "price": 26.7,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920294512383",
-  "img": "",
-  "ship": 6.0
- },
- {
   "t": "Sector 135 Orologio Uomo Cronografo Quarzo Blu 100m Cassa Alluminio",
   "price": 26.7,
   "src": "eBay",
@@ -1364,6 +1356,14 @@
   "price": 37.1,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/175585522799",
+  "img": "",
+  "ship": 5.0
+ },
+ {
+  "t": "Swatch Gent Flex Steel Lite GG403",
+  "price": 37.1,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/920317441463",
   "img": "",
   "ship": 5.0
  },
