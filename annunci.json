@@ -56,10 +56,26 @@
   "ship": 10.0
  },
  {
+  "t": "Casio Quartz Uomo quarzo analogico rettangolare nero quadrante bianco numeri",
+  "price": 21.49,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/407468558638",
+  "img": "",
+  "ship": 4.9
+ },
+ {
   "t": "Sector EX-20 orologio blu WR 10 ATM quarzo cronografo allarme con scatola",
   "price": 21.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/920297431366",
+  "img": "",
+  "ship": 0.0
+ },
+ {
+  "t": "orologio caravelle by bulova da Revisionare",
+  "price": 21.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/187029574116",
   "img": "",
   "ship": 0.0
  },
@@ -254,6 +270,14 @@
   "url": "https://www.ebay.it/itm/920276423790",
   "img": "",
   "ship": 5.11
+ },
+ {
+  "t": "Cassa Orologio Festina Suisse",
+  "price": 22.54,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/357324148350",
+  "img": "",
+  "ship": 3.0
  },
  {
   "t": "Tissot 41-42040 Cassa Orologio Plaque AU Watch Tissot 30mm",
@@ -1192,14 +1216,6 @@
   "ship": 5.0
  },
  {
-  "t": "Orologio VAMP blu (no: Pilot Citizen Bulova Casio Tissot Seiko Festina)",
-  "price": 36.0,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/227683234846",
-  "img": "",
-  "ship": 0.0
- },
- {
   "t": "Orologio Vagary by Citizen Aqua39 1012-S092523 Unisex Uomo Quarzo Acciaio 36mm",
   "price": 36.06,
   "src": "eBay",
@@ -1368,14 +1384,6 @@
   "ship": 5.2
  },
  {
-  "t": "Orologio Sector Expander 90 - Sportivo Nero e Giallo",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/407336511150",
-  "img": "",
-  "ship": 5.49
- },
- {
   "t": "Orologio Sector Black Eagle Con Quadrante Bianco",
   "price": 37.1,
   "src": "eBay",
@@ -1486,14 +1494,6 @@
   "url": "https://www.ebay.it/itm/147586701860",
   "img": "",
   "ship": 9.4
- },
- {
-  "t": "Casio Quartz MTP-1152 Orologio Quarzo Analogico Acciaio Data Quadrante Bianco",
-  "price": 37.1,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/920216561321",
-  "img": "",
-  "ship": 10.0
  },
  {
   "t": "Seiko card garanzia originale in bianco",
@@ -1654,14 +1654,6 @@
   "url": "https://www.ebay.it/itm/960336739883",
   "img": "",
   "ship": 0.0
- },
- {
-  "t": "Casio G-SHOCK GA-400GB nero/oro quarzo analogico-digitale 200 m antiurto box",
-  "price": 40.22,
-  "src": "eBay",
-  "url": "https://www.ebay.it/itm/840189801635",
-  "img": "",
-  "ship": 4.67
  },
  {
   "t": "OROLOGIO DA POLSO FOSSIL Blue BQ9307",
@@ -2408,6 +2400,14 @@
   "ship": 7.5
  },
  {
+  "t": "citizen miyota watch chronograph 0S10 lot X2 dial super lumed",
+  "price": 46.36,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/257738490336",
+  "img": "",
+  "ship": 9.9
+ },
+ {
   "t": "Orologio Smartwatch da uomo di Fossil della collezione Sport",
   "price": 46.45,
   "src": "eBay",
@@ -2580,6 +2580,14 @@
   "price": 47.5,
   "src": "eBay",
   "url": "https://www.ebay.it/itm/117523467016",
+  "img": "",
+  "ship": 6.0
+ },
+ {
+  "t": "Orologio da polso uomo Sector 200 Solotempo acciaio",
+  "price": 47.5,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/206596942020",
   "img": "",
   "ship": 6.0
  },
@@ -2766,6 +2774,14 @@
   "url": "https://www.ebay.it/itm/227568407621",
   "img": "",
   "ship": 9.4
+ },
+ {
+  "t": "Casio G-Shock GA-100CF Camouflage Nero Modulo 5081",
+  "price": 49.0,
+  "src": "eBay",
+  "url": "https://www.ebay.it/itm/801061763658",
+  "img": "",
+  "ship": 0.0
  },
  {
   "t": "SECTOR EXPANDER 90 OROLOGIO QUARTZ ANALOGICO ACCIAIO WR 10 ATM NATO NYLON",
